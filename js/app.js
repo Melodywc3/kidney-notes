@@ -14,7 +14,7 @@ const norm=s=>String(s).toLowerCase().replace(/[\s\-_（）()·・]/g,'').replac
 function qHTML(q,n){
   const L='ABCDEFGH';let body='';
   if(q.type==='mc'||q.type==='mm')body='<div class="opts">'+q.opts.map((o,i)=>`<button class="opt" data-i="${i}" aria-pressed="false"><span class="l">${L[i]}</span><span>${esc(o)}</span></button>`).join('')+'</div><div class="row"><button class="btn chk">檢查答案</button><button class="btn o rd">重做</button></div>';
-  if(q.type==='tf')body='<div class="opts" style="grid-template-columns:1fr 1fr"><button class="opt" data-i="1" aria-pressed="false"><span class="l">○</span><span>正確</span></button><button class="opt" data-i="0" aria-pressed="false"><span class="l">✕</span><span>錯誤</span></button></div><div class="row"><button class="btn chk">檢查答案</button><button class="btn o rd">重做</button></div>';
+  if(q.type==='tf')body='<div class="opts"><button class="opt" data-i="1" aria-pressed="false"><span class="l">○</span><span>正確</span></button><button class="opt" data-i="0" aria-pressed="false"><span class="l">✕</span><span>錯誤</span></button></div><div class="row"><button class="btn chk">檢查答案</button><button class="btn o rd">重做</button></div>';
   if(q.type==='fill'||q.type==='num')body=`<div class="row"><input class="in" ${q.type==='num'?'inputmode="decimal"':''} aria-label="作答" placeholder="${q.type==='num'?'輸入數字':'輸入答案'}">${q.unit?'<span>'+esc(q.unit)+'</span>':''}<button class="btn chk">檢查答案</button><button class="btn o rd">重做</button></div>`;
   if(q.type==='order'){const sh=shuf(q.items.map((t,i)=>i));body='<div class="ord">'+sh.map(i=>`<button class="chip" data-i="${i}">${esc(q.items[i])}</button>`).join('')+'</div><div class="seq"></div><div class="row"><button class="btn chk">檢查順序</button><button class="btn o rd">重排</button></div>'}
   if(q.type==='match'){const rs=shuf(q.pairs.map(p=>p[1]));body=q.pairs.map((p,i)=>`<div class="mrow"><span>${esc(p[0])}</span><select class="in" data-i="${i}" aria-label="${esc(p[0])}"><option value="">— 選擇 —</option>${rs.map(r=>`<option>${esc(r)}</option>`).join('')}</select></div>`).join('')+'<div class="row"><button class="btn chk">檢查配對</button><button class="btn o rd">重做</button></div>'}
@@ -140,7 +140,7 @@ $('#toc').addEventListener('click',e=>{if(e.target.closest('a'))setTimeout(sync)
 mq.addEventListener('change',sync);sync()}
 
 /* ---------- 字體 ---------- */
-let fs=LS.get('kfs2',null);if(fs==null)fs=LS.get('kfs',19)+1;const setFs=v=>{fs=Math.max(15,Math.min(26,v));document.documentElement.style.setProperty('--fs',fs+'px');LS.set('kfs2',fs)};
+let fs=LS.get('kfs3',null);if(fs==null)fs=LS.get('kfs2',LS.get('kfs',19)+1)+1;const setFs=v=>{fs=Math.max(15,Math.min(26,v));document.documentElement.style.setProperty('--fs',fs+'px');LS.set('kfs3',fs)};
 $('#fsUp').onclick=()=>setFs(fs+1);$('#fsDn').onclick=()=>setFs(fs-1);setFs(fs);
 
 /* ---------- 跨裝置同步（可用時） ---------- */
