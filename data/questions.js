@@ -14,7 +14,7 @@ window.QUESTIONS = [
 {id:'s3-3',sec:'s3',type:'mc',src:'國考型',q:'長期服用鋰鹽的病人出現多尿、口渴，診斷為腎源性尿崩症。下列哪一種利尿劑能減少其尿量？',opts:['Furosemide','Hydrochlorothiazide','Mannitol','Acetazolamide'],ans:1,exp:'Thiazide 造成輕度體積不足 → PT 回收鈉水增加 → 到集尿管的水量減少，尿量下降。'},
 {id:'s3-4',sec:'s3',type:'match',src:'自訂',q:'配對：給 desmopressin 後的反應與診斷。',pairs:[['尿變濃、尿量減少','中樞性尿崩症'],['尿量不變','腎源性尿崩症'],['血漿滲透壓偏低的大量稀尿','心因性多喝水']],exp:'中樞性缺 ADH，補了就有效；腎源性有 ADH 但沒反應；心因性是喝太多、血漿偏稀。'},
 {id:'s3-5',sec:'s3',type:'flash',src:'自訂',q:'回想卡：說出 ADH 從結合受體到水進入血液的完整路徑。',ans:'V₂ 受體（基底側）→ Gs → adenylyl cyclase → cAMP → PKA → AQP2 囊泡插入管腔側膜（並經 CREB 增加轉錄）→ 水經 AQP2 入胞 → 經基底側 AQP3/AQP4 回血液。'},
-{id:'s3-6',sec:'s3',type:'mc',src:'國考型',q:'心衰竭合併低血鈉的病人，下列哪一種藥物最能直接矯正其低血鈉？',opts:['Desmopressin','V₂ 受體拮抗劑（如 tolvaptan、conivaptan）','大量 5% 葡萄糖水','Spironolactone'],ans:1,exp:'V₂ 拮抗劑擋住 AQP2 插入，造成只排水不排鈉的 aquaresis。'},
+{id:'s3-6',sec:'s3',type:'mc',src:'國考型',q:'心衰竭合併低血鈉的病人，下列哪一種藥物最能直接矯正其低血鈉？',opts:['Desmopressin','V₂ 受體拮抗劑（如 tolvaptan、conivaptan）','大量 5% 葡萄糖水','Spironolactone'],ans:1,exp:'V₂ 拮抗劑使 AQP2 無法插入，造成只排水不排鈉的 aquaresis。'},
 {id:'s4-1',sec:'s4',type:'num',src:'國考型',q:'尿滲透壓 600 mOsm/L、尿量 1 mL/min、血漿滲透壓 300 mOsm/L，free water clearance 為多少 mL/min？（負值請加負號）',ans:-1,tol:0.05,unit:'mL/min',exp:'C_osm = 600×1/300 = 2；C_H₂O = 1 − 2 = −1，代表 ADH 作用、水被保留。'},
 {id:'s4-2',sec:'s4',type:'mc',src:'自訂',q:'血糖 600 mg/dL 的病人多尿，主要是哪一段腎小管的水回收減少？',opts:['近曲小管','下降細支','粗上升支','集尿管'],ans:0,exp:'滲透性利尿：葡萄糖留在 PT 管腔使水留在管腔，PT 負責 60–70% 的水，影響最大。'},
 {id:'s4-3',sec:'s4',type:'tf',src:'自訂',q:'使用 loop 利尿劑時，尿液接近等張，free water clearance 接近 0。',ans:true,exp:'TAL 失去稀釋與建立梯度的能力，尿接近等張。'},

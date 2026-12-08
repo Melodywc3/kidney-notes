@@ -89,4 +89,36 @@ select.in{width:auto;max-width:100%}
 .lb .ctl{display:flex;gap:10px;margin-top:12px}
 .lb .ctl button{min-height:44px;min-width:44px;padding:0 16px;border-radius:10px;border:1px solid #fff6;background:#0006;color:#fff;font-weight:700}
 
-.sim{display:block;width:100%;height:85vh;min-height:560px;border:1px solid var(--line);border-radius:12px;background:#F3F5F7;margin-top:10px}
+/* 腎元溶質處理互動模型（s12，js/sim.js） */
+.simx{--c-na:light-dark(#e0661b,#ff8a4c);--c-cl:light-dark(#2456c4,#7aa2ff);--c-k:light-dark(#2e8b3e,#6fd38a);--c-hco3:light-dark(#129ca8,#4fd3de);--c-glu:light-dark(#7a4a12,#d9a066);--c-aa:light-dark(#7d3c98,#c58ae0);--c-in:light-dark(#9b1b30,#ff7088);--tube:light-dark(#f6e7ba,#3a3320);--tubeS:light-dark(#c9a227,#a88a2a);--cap:light-dark(#e3b3a6,#6b3a30);--capS:light-dark(#b4472e,#ff8b7b);--sh1:light-dark(#1e3a5f,#9cc4ec);--sh2:light-dark(#3f6e99,#6f9fd0);--sh3:light-dark(#7fa3c4,#477aa8);--sh4:light-dark(#b9cde0,#2d4f70)}
+.simx mark{background:var(--m1);color:inherit;padding:0 2px;border-radius:2px}
+.simx .muted{color:var(--mute);font-size:.85rem}
+.simx h4{font-size:1.05rem;margin:1.2em 0 .3em}
+.simx .f{white-space:normal;font-family:inherit;font-size:.92rem}
+.simx td.n,.simx .n{text-align:end;font-variant-numeric:tabular-nums;white-space:nowrap}
+.simx .hv{padding:0 3px;border-radius:2px}
+.wb{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:20px;align-items:start;margin-top:14px}
+.wbR{position:sticky;top:84px;background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:6px 16px 12px;max-height:calc(100vh - 100px);overflow:auto}
+@media(max-width:1200px){.wb{grid-template-columns:minmax(0,1fr)}.wbR{position:static;max-height:none}}
+.simfig{margin:0;background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:12px}
+.simfig svg{display:block;width:100%;height:auto}.simfig figcaption{font-size:.8rem;color:var(--mute);line-height:1.5;margin-top:6px}
+#neph .st{fill:var(--ink);font-size:16px}#neph .ss{fill:var(--mute);font-size:14px}
+#neph .tube{fill:var(--tube);stroke:var(--tubeS)}#neph .cap{fill:var(--cap);stroke:var(--capS)}#gates{stroke:var(--ink)}
+.simx .ctl{display:grid;grid-template-columns:minmax(0,1fr);gap:2px;margin:10px 0}
+.simx .ctl label{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;font-size:.85rem;color:var(--mute)}
+.simx .ctl input{grid-column:1/-1;width:100%;accent-color:var(--pri)}
+.simx .ctl output{color:var(--ink);font-variant-numeric:tabular-nums}
+.btns{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:6px 0}
+.btns button{font-size:.8rem;min-height:36px;padding:4px 10px;border:1px solid var(--line);border-radius:8px;background:var(--paper);color:var(--ink)}
+.btns button:hover{background:var(--pri2);border-color:var(--pri)}
+.btns button.on{background:var(--pri);color:var(--paper);border-color:var(--pri)}
+.mol{display:flex;flex-wrap:wrap;gap:6px 10px;margin:0 0 6px}
+.mol label{display:flex;align-items:center;gap:6px;font-size:.8rem;cursor:pointer;padding:4px 10px;border:1px solid var(--line);border-radius:999px;background:var(--paper)}
+.mol input{accent-color:var(--pri);margin:0}
+.mol i,#foc button i{width:10px;height:10px;border-radius:50%;display:inline-block}#foc button i{margin-inline-end:6px}
+.led{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:8px 16px;margin:12px 0}
+.led .row{display:grid;grid-template-columns:8em minmax(0,1fr) 9em;gap:10px;align-items:center;font-size:.85rem;margin:4px 0}
+.led .bar{display:flex;height:14px;background:var(--bg);border-radius:4px;overflow:hidden}.led .bar i{display:block;height:100%}
+.lg{display:flex;flex-wrap:wrap;align-items:center;gap:4px 10px;font-size:.8rem;color:var(--mute);margin:8px 0 0}.lg i{display:inline-block;width:22px;height:12px;border-radius:2px;vertical-align:-1px}
+.pl{font-weight:700;margin:12px 0 2px;padding-top:8px;border-top:1px solid var(--line)}.pl:first-child{border-top:0;padding-top:0}
+.sq{border-inline-start:4px solid var(--pri);background:var(--bg);padding:8px 14px;border-radius:0 10px 10px 0;margin:.6em 0}
