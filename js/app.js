@@ -80,7 +80,7 @@ function stats(){const ids=Q.filter(q=>q.type!=='flash').map(q=>q.id);const a=id
 /* ---------- 目錄 ---------- */
 function toc(){
   const secs=$$('.sec');
-  $('#toc').innerHTML=secs.map((s,i)=>{const qn=Q.filter(q=>q.sec===s.id).length;return `<a href="#${s.id}" data-s="${s.id}"><span class="n">${i===0?'◎':i}</span><span>${esc(s.dataset.t)}</span><span class="c">${qn?qn+' 題':''}</span></a>`}).join('')+'<div class="legend"><b>標記顏色</b><br><span style="background:#ffe25a;color:#3a2f00;padding:0 6px;border-radius:4px">重點</span> <span style="background:var(--acc);color:#fff;padding:0 6px;border-radius:4px">不懂</span> <span style="background:#3f7fd6;color:#fff;padding:0 6px;border-radius:4px">再複習</span><br>★★ 國考與期末常考・★ 重點</div>';
+  $('#toc').innerHTML=secs.map((s,i)=>{const qn=Q.filter(q=>q.sec===s.id).length;return `<a href="#${s.id}" data-s="${s.id}"><span class="n">${i===0?'◎':i}</span><span>${esc(s.dataset.t)}</span><span class="c">${qn?qn+' 題':''}</span></a>`}).join('')+'<div class="legend"><b>標記顏色</b><br><span style="background:var(--hl);color:var(--hlInk);padding:0 6px;border-radius:4px">重點</span> <span style="background:var(--acc);color:var(--onc);padding:0 6px;border-radius:4px">不懂</span> <span style="background:var(--blu);color:var(--onc);padding:0 6px;border-radius:4px">再複習</span><br>★★ 國考與期末常考・★ 重點</div>';
   const io=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting){$$('#toc a').forEach(a=>a.classList.toggle('on',a.dataset.s===e.target.id))}})},{rootMargin:'-30% 0px -60% 0px'});
   secs.forEach(s=>io.observe(s));
   $('#toc').addEventListener('click',e=>{if(e.target.closest('a'))$('#toc').classList.remove('open')});
@@ -88,7 +88,7 @@ function toc(){
 
 /* ---------- 標記 ---------- */
 let MK=LS.get('kmarks',{}),cur=null,flt='0',dbApi=null;
-const TL={1:'重點',2:'不懂',3:'再複習'},TC={1:'#ffe25a',2:'var(--acc)',3:'#3f7fd6'};
+const TL={1:'重點',2:'不懂',3:'再複習'},TC={1:'var(--hl)',2:'var(--acc)',3:'var(--blu)'};
 function applyMarks(){
   $$('.mk').forEach(el=>{
     const k=el.dataset.mk,m=MK[k];

@@ -3,13 +3,13 @@
    PICTURE: 自繪腎小管地圖、逆流倍增、細胞運輸示意與滴定曲線
    COLOUR and TYPE: 紙白＋深青（水與腎）＋磚紅（考點），螢光黃/紅/藍三色標記；Noto Sans TC
    LAYOUT: 寬版：左側固定目錄，右側內容滿版，圖文並排；窄螢幕收合目錄 */
-:root{color-scheme:light dark;--bg:light-dark(#f6f4ef,#121417);--paper:light-dark(#fff,#1b1e22);--ink:light-dark(#1b1f24,#ebe8e1);--mute:light-dark(#5a626c,#a5acb4);--line:light-dark(#e2ded4,#2e333a);--pri:light-dark(#0b6a78,#5fc6d2);--pri2:light-dark(#e3f2f3,#16343a);--acc:light-dark(#b8392a,#ff8b7b);--acc2:light-dark(#fbe9e5,#3a1f1b);--ok:light-dark(#1d7a3c,#6fd391);--bad:light-dark(#b8392a,#ff8b7b);--m1:light-dark(#fff1a8,#5a4b05);--m2:light-dark(#ffd6d0,#5a1f18);--m3:light-dark(#d4e6ff,#16325a);--fs:20px}
+:root{color-scheme:light dark;--bg:light-dark(#efe6dd,#1a1718);--paper:light-dark(#fbf8f4,#231f20);--ink:light-dark(#231f20,#efe6dd);--mute:light-dark(#6b625d,#b3a89f);--line:light-dark(#ddd2c5,#3a3335);--pri:light-dark(#2a7178,#7ebdc2);--pri2:light-dark(#ddecec,#1d3335);--acc:light-dark(#bb4430,#e8806b);--acc2:light-dark(#f7e0d8,#3b221d);--ok:light-dark(#1f6e47,#7fd19a);--bad:light-dark(#bb4430,#e8806b);--m1:light-dark(#f3dfa2,#4f4320);--m2:light-dark(#f4cfc5,#55261f);--m3:light-dark(#cfe5e7,#1f3d40);--hl:#f3dfa2;--hlB:#d6b85c;--hlInk:#231f20;--blu:light-dark(#3d6a9e,#8fb0dc);--gold:light-dark(#c9a227,#e3c46a);--onc:light-dark(#fff,#231f20);--fs:20px}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:84px;font-size:var(--fs)}
 body{margin:0;background:var(--bg);color:var(--ink);font:1rem/1.75 "Noto Sans TC","PingFang TC","Microsoft JhengHei",system-ui,sans-serif;letter-spacing:.1pt;overflow-x:clip}
 h2{font-size:1.75rem;line-height:1.25;margin:0 0 .6em;text-wrap:balance}h3{font-size:1.25rem;line-height:1.35;margin:0 0 .5em}
-p{margin:.45em 0}ul,ol{margin:.4em 0;padding-inline-start:1.4em}li{margin:.2em 0}b,strong{font-weight:700}
+a{color:var(--pri)}p{margin:.45em 0}ul,ol{margin:.4em 0;padding-inline-start:1.4em}li{margin:.2em 0}b,strong{font-weight:700}
 .k{color:var(--acc);font-weight:700}.tag{display:inline-block;font-size:.72rem;font-weight:700;padding:.05em .55em;border-radius:99px;vertical-align:.15em;margin-inline-end:.3em;background:var(--acc2);color:var(--acc)}.tag.c{background:var(--pri2);color:var(--pri)}
 button{font:inherit;color:inherit;cursor:pointer}button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,a:focus-visible{outline:3px solid var(--pri);outline-offset:2px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
@@ -30,7 +30,7 @@ button{font:inherit;color:inherit;cursor:pointer}button:focus-visible,input:focu
 .sec{margin-bottom:44px}.sec>h2{padding-bottom:.3em;border-bottom:3px solid var(--pri)}
 .lead{font-size:1.05rem;padding:14px 18px;border-radius:12px;background:var(--pri2);margin-bottom:18px}
 .blk{position:relative;background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:20px 24px;margin-bottom:16px;transition:background .2s}
-.blk.mk-1{background:color-mix(in srgb,var(--m1) 55%,var(--paper));border-color:#d9b800}.blk.mk-2{background:color-mix(in srgb,var(--m2) 55%,var(--paper));border-color:var(--acc)}.blk.mk-3{background:color-mix(in srgb,var(--m3) 55%,var(--paper));border-color:#3f7fd6}
+.blk.mk-1{background:color-mix(in srgb,var(--m1) 55%,var(--paper));border-color:var(--hlB)}.blk.mk-2{background:color-mix(in srgb,var(--m2) 55%,var(--paper));border-color:var(--acc)}.blk.mk-3{background:color-mix(in srgb,var(--m3) 55%,var(--paper));border-color:var(--blu)}
 .blk h3{padding-inline-end:120px}
 .two{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:26px;align-items:start}
 @media(max-width:1200px){.two{grid-template-columns:minmax(0,1fr)}}
@@ -62,7 +62,7 @@ select.in{width:auto;max-width:100%}
 @media(max-width:700px){.mrow{grid-template-columns:minmax(0,1fr)}.q .qt{padding-inline-end:0;padding-top:34px}}
 .card{padding:14px;border:1px dashed var(--pri);border-radius:10px;background:var(--bg);display:none;margin-top:10px}.card.show{display:block}
 .mkb{position:absolute;top:12px;inset-inline-end:12px;min-height:40px;padding:0 12px;border-radius:99px;border:1px solid var(--line);background:var(--paper);font-size:.8rem;font-weight:700}
-.mkb.on1{background:#ffe25a;color:#3a2f00;border-color:#d9b800}.mkb.on2{background:var(--acc);color:#fff;border-color:var(--acc)}.mkb.on3{background:#3f7fd6;color:#fff;border-color:#3f7fd6}
+.mkb.on1{background:var(--hl);color:var(--hlInk);border-color:var(--hlB)}.mkb.on2{background:var(--acc);color:var(--onc);border-color:var(--acc)}.mkb.on3{background:var(--blu);color:var(--onc);border-color:var(--blu)}
 .mknote{margin-top:10px;font-size:.88rem;padding:8px 12px;border-radius:8px;background:color-mix(in srgb,var(--paper) 70%,transparent);border:1px dashed var(--mute)}
 .pop{position:fixed;z-index:50;width:min(340px,92vw);background:var(--paper);border:1px solid var(--line);border-radius:14px;box-shadow:0 12px 40px rgb(0 0 0/.25);padding:14px;display:none}.pop.show{display:block}
 .pop .tg{display:flex;gap:8px;margin-bottom:10px}.pop .tg button{flex:1;min-height:44px;border-radius:10px;border:2px solid transparent;font-weight:700;font-size:.85rem}
@@ -90,7 +90,7 @@ select.in{width:auto;max-width:100%}
 .lb .ctl button{min-height:44px;min-width:44px;padding:0 16px;border-radius:10px;border:1px solid #fff6;background:#0006;color:#fff;font-weight:700}
 
 /* 腎元溶質處理互動模型（s12，js/sim.js） */
-.simx{--c-na:light-dark(#e0661b,#ff8a4c);--c-cl:light-dark(#2456c4,#7aa2ff);--c-k:light-dark(#2e8b3e,#6fd38a);--c-hco3:light-dark(#129ca8,#4fd3de);--c-glu:light-dark(#7a4a12,#d9a066);--c-aa:light-dark(#7d3c98,#c58ae0);--c-in:light-dark(#9b1b30,#ff7088);--tube:light-dark(#f6e7ba,#3a3320);--tubeS:light-dark(#c9a227,#a88a2a);--cap:light-dark(#e3b3a6,#6b3a30);--capS:light-dark(#b4472e,#ff8b7b);--sh1:light-dark(#1e3a5f,#9cc4ec);--sh2:light-dark(#3f6e99,#6f9fd0);--sh3:light-dark(#7fa3c4,#477aa8);--sh4:light-dark(#b9cde0,#2d4f70)}
+.simx{--c-na:light-dark(#e0661b,#ff8a4c);--c-cl:light-dark(#2456c4,#7aa2ff);--c-k:light-dark(#2e8b3e,#6fd38a);--c-hco3:light-dark(#129ca8,#4fd3de);--c-glu:light-dark(#7a4a12,#d9a066);--c-aa:light-dark(#7d3c98,#c58ae0);--c-in:light-dark(#9b1b30,#ff7088);--tube:light-dark(#f3dfa2,#3d3521);--tubeS:light-dark(#c9a227,#a88a2a);--cap:light-dark(#e8b8ab,#6b3a30);--capS:light-dark(#bb4430,#e8806b);--sh1:light-dark(#1e3a5f,#9cc4ec);--sh2:light-dark(#3f6e99,#6f9fd0);--sh3:light-dark(#7fa3c4,#477aa8);--sh4:light-dark(#b9cde0,#2d4f70)}
 .simx mark{background:var(--m1);color:inherit;padding:0 2px;border-radius:2px}
 .simx .muted{color:var(--mute);font-size:.85rem}
 .simx h4{font-size:1.05rem;margin:1.2em 0 .3em}

@@ -103,8 +103,8 @@ const txt=(id,s)=>{$(id).textContent=s;};
 // ---- 偏離正常值的配色：比值 = (目前 + 底數) ÷ (正常 + 底數)，底數 = 正常過濾量的 1%
 const TOL={na:1.5,cl:1.5,k:1.3,hco3:1.5,glu:1.3,aa:1.5,in:1.25};
 const N0=['var(--m1)','var(--ink)'];
-const HI=[N0,['#F9C6D3','#18212B'],['#EE4B5A','#fff'],['#B5452F','#fff'],['#6E1A1A','#fff']];
-const LO=[N0,['#D3F0D6','#18212B'],['#96D3A0','#18212B'],['#3F9A5C','#fff'],['#1C5E35','#fff']];
+const HI=[N0,['#F4CFC5','#231f20'],['#E0806B','#231f20'],['#BB4430','#fff'],['#6E1F14','#fff']];
+const LO=[N0,['#D3F0D6','#231f20'],['#96D3A0','#231f20'],['#3F9A5C','#fff'],['#1C5E35','#fff']];
 let cN=null;
 const lvl=(v,n,k)=>{const sol=cN.sol[k],fl=sol.F0*.01,r=(Math.max(v,0)+fl)/(Math.max(n,0)+fl),L=Math.min(Math.floor(Math.abs(Math.log(r))/Math.log(TOL[k])+1e-9),4);return r>=1?HI[L]:LO[L];};
 const hv=(v,n,k,t)=>{const [bg,fg]=lvl(v,n,k);return `<span class="hv" style="background:${bg};color:${fg}">${t}</span>`;};
