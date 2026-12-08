@@ -162,3 +162,4 @@ select.in{width:auto;max-width:100%}
 .fk dt{font-weight:600;color:var(--pri)}
 .fk dd{margin:0 0 calc(var(--u)*.6)}
 @media(max-width:1000px){.fig.side{grid-template-columns:1fr}}
+.sumh{font-size:.875rem;font-weight:600;color:var(--mute);margin:calc(var(--u)*1.2) 0 0;letter-spacing:.08em}
