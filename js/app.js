@@ -19,7 +19,7 @@ function qHTML(q,n){
   if(q.type==='order'){const sh=shuf(q.items.map((t,i)=>i));body='<div class="ord">'+sh.map(i=>`<button class="chip" data-i="${i}">${esc(q.items[i])}</button>`).join('')+'</div><div class="seq"></div><div class="row"><button class="btn chk">檢查順序</button><button class="btn o rd">重排</button></div>'}
   if(q.type==='match'){const rs=shuf(q.pairs.map(p=>p[1]));body=q.pairs.map((p,i)=>`<div class="mrow"><span>${esc(p[0])}</span><select class="in" data-i="${i}" aria-label="${esc(p[0])}"><option value="">— 選擇 —</option>${rs.map(r=>`<option>${esc(r)}</option>`).join('')}</select></div>`).join('')+'<div class="row"><button class="btn chk">檢查配對</button><button class="btn o rd">重做</button></div>'}
   if(q.type==='flash')body=`<div class="row"><button class="btn chk">翻開答案</button></div><div class="card">${esc(q.ans)}<div class="row"><button class="btn sg" data-g="1">我答得出來</button><button class="btn o sg" data-g="0">還不熟</button></div></div>`;
-  const tag=q.src==='自訂'?'<span class="tag c">自訂</span>':`<span class="tag">${esc(q.src)}</span>`;
+  const tag=(q.src==='自訂'?'<span class="tag c">自訂</span>':`<span class="tag">${esc(q.src)}</span>`)+(q.lv?`<span class="tag lv">${esc(q.lv)}</span>`:'');
   return `<div class="q mk" data-mk="q-${q.id}" data-qid="${q.id}" data-title="題 ${n}：${esc(q.q.slice(0,30))}"><div class="qt"><span class="ty">${n}・${TN[q.type]}</span>${tag}${esc(q.q)}</div>${body}<div class="fb"></div></div>`;
 }
 
