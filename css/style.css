@@ -3,11 +3,11 @@
    PICTURE: 自繪腎小管地圖、逆流倍增、細胞運輸示意與滴定曲線
    COLOUR and TYPE: 紙白＋深青（水與腎）＋磚紅（考點），螢光黃/紅/藍三色標記；Noto Sans TC
    LAYOUT: 寬版：左側固定目錄，右側內容滿版，圖文並排；窄螢幕收合目錄 */
-:root{color-scheme:light dark;--bg:light-dark(#f6f4ef,#121417);--paper:light-dark(#fff,#1b1e22);--ink:light-dark(#1b1f24,#ebe8e1);--mute:light-dark(#5a626c,#a5acb4);--line:light-dark(#e2ded4,#2e333a);--pri:light-dark(#0b6a78,#5fc6d2);--pri2:light-dark(#e3f2f3,#16343a);--acc:light-dark(#b8392a,#ff8b7b);--acc2:light-dark(#fbe9e5,#3a1f1b);--ok:light-dark(#1d7a3c,#6fd391);--bad:light-dark(#b8392a,#ff8b7b);--m1:light-dark(#fff1a8,#5a4b05);--m2:light-dark(#ffd6d0,#5a1f18);--m3:light-dark(#d4e6ff,#16325a);--fs:19px}
+:root{color-scheme:light dark;--bg:light-dark(#f6f4ef,#121417);--paper:light-dark(#fff,#1b1e22);--ink:light-dark(#1b1f24,#ebe8e1);--mute:light-dark(#5a626c,#a5acb4);--line:light-dark(#e2ded4,#2e333a);--pri:light-dark(#0b6a78,#5fc6d2);--pri2:light-dark(#e3f2f3,#16343a);--acc:light-dark(#b8392a,#ff8b7b);--acc2:light-dark(#fbe9e5,#3a1f1b);--ok:light-dark(#1d7a3c,#6fd391);--bad:light-dark(#b8392a,#ff8b7b);--m1:light-dark(#fff1a8,#5a4b05);--m2:light-dark(#ffd6d0,#5a1f18);--m3:light-dark(#d4e6ff,#16325a);--fs:20px}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:84px;font-size:var(--fs)}
-body{margin:0;background:var(--bg);color:var(--ink);font:1rem/1.75 "Noto Sans TC","PingFang TC","Microsoft JhengHei",system-ui,sans-serif;overflow-x:clip}
+body{margin:0;background:var(--bg);color:var(--ink);font:1rem/1.75 "Noto Sans TC","PingFang TC","Microsoft JhengHei",system-ui,sans-serif;letter-spacing:.1pt;overflow-x:clip}
 h2{font-size:1.75rem;line-height:1.25;margin:0 0 .6em;text-wrap:balance}h3{font-size:1.25rem;line-height:1.35;margin:0 0 .5em}
 p{margin:.45em 0}ul,ol{margin:.4em 0;padding-inline-start:1.4em}li{margin:.2em 0}b,strong{font-weight:700}
 .k{color:var(--acc);font-weight:700}.tag{display:inline-block;font-size:.72rem;font-weight:700;padding:.05em .55em;border-radius:99px;vertical-align:.15em;margin-inline-end:.3em;background:var(--acc2);color:var(--acc)}.tag.c{background:var(--pri2);color:var(--pri)}
@@ -88,3 +88,5 @@ select.in{width:auto;max-width:100%}
 .lb p{color:#fff;max-width:900px;text-align:center;margin:12px 0 0;font-size:.95rem}
 .lb .ctl{display:flex;gap:10px;margin-top:12px}
 .lb .ctl button{min-height:44px;min-width:44px;padding:0 16px;border-radius:10px;border:1px solid #fff6;background:#0006;color:#fff;font-weight:700}
+
+.sim{display:block;width:100%;height:85vh;min-height:560px;border:1px solid var(--line);border-radius:12px;background:#F3F5F7;margin-top:10px}

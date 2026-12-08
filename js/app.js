@@ -135,7 +135,7 @@ $('#resetQ').onclick=function(){if(this.dataset.c){ST={};LS.set('kq',ST);renderQ
 $('#tocBtn').onclick=()=>$('#toc').classList.toggle('open');
 
 /* ---------- 字體 ---------- */
-let fs=LS.get('kfs',19);const setFs=v=>{fs=Math.max(15,Math.min(26,v));document.documentElement.style.setProperty('--fs',fs+'px');LS.set('kfs',fs)};
+let fs=LS.get('kfs2',null);if(fs==null)fs=LS.get('kfs',19)+1;const setFs=v=>{fs=Math.max(15,Math.min(26,v));document.documentElement.style.setProperty('--fs',fs+'px');LS.set('kfs2',fs)};
 $('#fsUp').onclick=()=>setFs(fs+1);$('#fsDn').onclick=()=>setFs(fs-1);setFs(fs);
 
 /* ---------- 跨裝置同步（可用時） ---------- */

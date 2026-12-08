@@ -12,6 +12,7 @@
 | `data/questions.js` | 題庫 `window.QUESTIONS` |
 | `data/figures.js` | 共筆圖清單 `window.FIGURES` |
 | `assets/img/` | 共筆圖（jpg，檔名 `<區塊 id>-<序號>.jpg`） |
+| `sim/nephron.html` | 腎元溶質處理互動模型（獨立頁面，原 Claude artifact 搬來），用 iframe 嵌在 s0 的 `s0-sim` 區塊 |
 | `tests/check.py` | Playwright 檢查與截圖 |
 
 ## 內容結構
