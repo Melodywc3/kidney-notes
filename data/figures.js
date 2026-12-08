@@ -1,5 +1,12 @@
 /* 共筆圖。blk 對應 index.html 中 .blk 的 data-mk；src 為原共筆 docx 內的檔名。 */
 window.FIGURES = [
+{"blk": "s0-map", "file": "assets/img/s0-map-w1.jpg", "cap": "腎元各段的再吸收與分泌：PCT 回收大部分溶質與水，Henle 環、DCT、集尿管依序調整（OpenStax《Anatomy & Physiology》，CC BY 3.0）", "src": "Wikimedia Commons: 2618 Nephron Secretion Reabsorption.jpg"},
+{"blk": "s0-map", "file": "assets/img/s0-map-w2.jpg", "cap": "腎元各段功能、管內滲透壓（mOsm/L）、對水通透性與藥物作用點（M. Komorniczak，CC BY 3.0）", "src": "Wikimedia Commons: Kidney nephron molar transport diagram.png"},
+{"blk": "s2-a", "file": "assets/img/s2-a-w1.jpg", "cap": "Henle 環逆流倍增：上升支送出 NaCl 使間質變濃，下降支水移出，管內滲透壓由 300 升到 1200 mOsm/L（OpenStax《Anatomy & Physiology》，CC BY 3.0）", "src": "Wikimedia Commons: 2621 Loop of Henle Countercurrent Multiplier System.jpg"},
+{"blk": "s3-a", "file": "assets/img/s3-a-w1.jpg", "cap": "Aquaporin 水通道：ADH 使 AQP2 插入集尿管管腔側膜，水經基底側 AQP3/4 回到血液（OpenStax《Anatomy & Physiology》，CC BY 3.0）", "src": "Wikimedia Commons: 2625 Aquaporin Water Channel.jpg"},
+{"blk": "s9-b", "file": "assets/img/s9-b-w1.jpg", "cap": "近曲小管回收 HCO₃⁻：H⁺ 分泌到管腔與 HCO₃⁻ 結合成 CO₂ 進入細胞，細胞內再生的 HCO₃⁻ 經基底側回到血液（OpenStax《Anatomy & Physiology》，CC BY 3.0）", "src": "Wikimedia Commons: 2715 Conservation of Bicarbonate in Kidney-01.jpg"},
+{"blk": "s9-c", "file": "assets/img/s9-c-w1.jpg", "cap": "α 間細胞：管腔側 H⁺-ATPase 與 H⁺/K⁺-ATPase 分泌 H⁺，基底側 kAE1 以 Cl⁻ 交換送出 HCO₃⁻（Wikimedia Commons，公有領域）", "src": "Wikimedia Commons: Alpha Intercalated Cell Cartoon.jpg"},
+{"blk": "s10-b", "file": "assets/img/s10-b-w1.jpg", "cap": "淨過濾壓：腎絲球微血管靜水壓減去 Bowman 囊靜水壓與血漿膠體滲透壓（OpenStax《Anatomy & Physiology》，CC BY 3.0）", "src": "Wikimedia Commons: 2617 Net Filtration PressureN.jpg"},
 {"blk": "s1-c", "file": "assets/img/s1-c-1.jpg", "cap": "水與鈉的再吸收耦合：溶質被回收後，水經細胞內或細胞間路徑跟著回到血液（Guyton）", "src": "image7.jpeg"},
 {"blk": "s1-c", "file": "assets/img/s1-c-2.jpg", "cap": "沿腎小管各段剩餘水量的百分比（PT 65%、Henle 環 15%）", "src": "image8.png"},
 {"blk": "s1-c", "file": "assets/img/s1-c-3.jpg", "cap": "近曲小管內各物質濃度與血漿比值：等滲透壓再吸收", "src": "image10.png"},

@@ -11,7 +11,7 @@
 | `js/app.js` | 題目渲染與批改、標記、目錄、字體、共筆圖庫與放大檢視 |
 | `data/questions.js` | 題庫 `window.QUESTIONS` |
 | `data/figures.js` | 共筆圖清單 `window.FIGURES` |
-| `assets/img/` | 共筆圖（jpg，檔名 `<區塊 id>-<序號>.jpg`） |
+| `assets/img/` | 圖（jpg）。共筆圖檔名 `<區塊 id>-<序號>.jpg`；網路文獻圖 `<區塊 id>-w<序號>.jpg`，`src` 寫 `Wikimedia Commons: 原檔名`，`cap` 末尾註明出處與授權 |
 | `js/sim.js` | 第十二章（`#s12`）腎元溶質處理互動模型的計算與動畫；顏色用 `.simx` 上的 CSS 變數，支援亮暗主題 |
 | `tests/check.py` | Playwright 檢查與截圖 |
 

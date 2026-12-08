@@ -165,7 +165,7 @@ function renderGal(){
   Object.keys(by).forEach(k=>{
     const blk=document.querySelector(`.blk[data-mk="${k}"]`);if(!blk)return;
     const g=document.createElement('div');g.className='gal';
-    g.innerHTML=`<div class="gal-h">共筆圖（${by[k].length}）・點圖放大</div><div class="gal-g">`+by[k].map(i=>`<figure><button data-fi="${i}" aria-label="放大：${esc(FIGS[i].cap)}"><img loading="lazy" src="${esc(FIGS[i].file)}" alt="${esc(FIGS[i].cap)}"></button><figcaption>${esc(FIGS[i].cap)}</figcaption></figure>`).join('')+'</div>';
+    g.innerHTML=`<div class="gal-h">圖（${by[k].length}）・點圖放大</div><div class="gal-g">`+by[k].map(i=>`<figure><button data-fi="${i}" aria-label="放大：${esc(FIGS[i].cap)}"><img loading="lazy" src="${esc(FIGS[i].file)}" alt="${esc(FIGS[i].cap)}"></button><figcaption>${esc(FIGS[i].cap)}</figcaption></figure>`).join('')+'</div>';
     blk.append(g);
   });
 }
