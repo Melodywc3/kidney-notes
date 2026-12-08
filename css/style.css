@@ -61,7 +61,7 @@ th{border-bottom:2px solid var(--ink);font-weight:600;font-size:.875rem;color:va
 .note,.clin{padding-top:calc(var(--u)/2);margin:calc(var(--u)*1.5) 0;border-top:2px solid var(--acc)}
 .clin{border-top-color:var(--pri)}
 .note>b:first-child{color:var(--acc)}.clin>b:first-child{color:var(--pri)}
-.f{font-family:"Times New Roman",serif;font-size:1.1rem;padding:calc(var(--u)/2) 0 calc(var(--u)/2) 1.75rem;margin:0 0 var(--u);overflow-x:auto;white-space:nowrap}
+.f{font-size:1rem;font-weight:450;padding:calc(var(--u)/2) 0 calc(var(--u)/2) 1.75rem;margin:0 0 var(--u);overflow-x:auto;white-space:nowrap}
 .ext{font-size:.875rem;color:var(--mute)}.ext a{color:var(--pri)}
 .only .blk:not([class*=mk-]),.only .q:not([class*=mk-]),.only .lead{display:none}
 @media(max-width:600px){h2{font-size:1.25rem}table{font-size:.875rem}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:7em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:6.5em;margin-inline-start:-7em;font-weight:600;white-space:normal}.stack td:empty{display:none}}
