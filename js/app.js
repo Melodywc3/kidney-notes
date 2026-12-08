@@ -93,7 +93,7 @@ function applyMarks(){
   $$('.mk').forEach(el=>{
     const k=el.dataset.mk,m=MK[k];
     el.classList.remove('mk-1','mk-2','mk-3');
-    let b=el.querySelector(':scope>.mkb');if(!b){b=document.createElement('button');b.className='mkb';b.dataset.k=k;el.prepend(b)}
+    const h=el.matches('.blk')?el.querySelector(':scope>h3'):null;let b=(h||el).querySelector(':scope>.mkb');if(!b){b=document.createElement('button');b.className='mkb';b.dataset.k=k;if(h){if(!h.querySelector(':scope>.t')){const t=document.createElement('span');t.className='t';t.append(...h.childNodes);h.append(t)}h.append(b)}else el.prepend(b)}
     b.className='mkb'+(m?' on'+m.tag:'');b.textContent=m?'★ '+TL[m.tag]:'☆ 標記';b.setAttribute('aria-label',(m?'修改標記：':'標記：')+(el.dataset.title||''));
     let nt=el.querySelector(':scope>.mknote');
     if(m){el.classList.add('mk-'+m.tag);if(m.note){if(!nt){nt=document.createElement('div');nt.className='mknote';el.append(nt)}nt.textContent='筆記：'+m.note}else if(nt)nt.remove()}else if(nt)nt.remove();
@@ -132,7 +132,12 @@ $('#flt').onclick=e=>{const b=e.target.closest('button');if(!b)return;flt=b.data
 $('#mlist').onclick=e=>{const b=e.target.closest('.mi');if(!b)return;const el=document.querySelector(`[data-mk="${CSS.escape(b.dataset.k)}"]`);if(el){if(innerWidth<900)$('#drawer').classList.remove('open');el.scrollIntoView({behavior:'smooth',block:'start'});el.animate([{outline:'3px solid var(--pri)'},{outline:'3px solid transparent'}],{duration:1600})}};
 $('#onlyMk').onclick=function(){const on=this.getAttribute('aria-pressed')!=='true';this.setAttribute('aria-pressed',on);$('#main').classList.toggle('only',on)};
 $('#resetQ').onclick=function(){if(this.dataset.c){ST={};LS.set('kq',ST);renderQuiz();applyMarks();stats();this.textContent='已清除';delete this.dataset.c}else{this.dataset.c=1;this.textContent='再按一次確認清除'}};
-$('#tocBtn').onclick=()=>$('#toc').classList.toggle('open');
+/* 目錄收合：寬螢幕收合整欄（記住狀態），窄螢幕為抽屜 */
+{const mq=matchMedia('(min-width:1001px)'),tb=$('#tocBtn');let tc=LS.get('ktoc',false);
+const sync=()=>{$('#wrap').classList.toggle('tc',tc);tb.setAttribute('aria-expanded',mq.matches?!tc:$('#toc').classList.contains('open'))};
+tb.onclick=()=>{if(mq.matches){tc=!tc;LS.set('ktoc',tc)}else $('#toc').classList.toggle('open');sync()};
+$('#toc').addEventListener('click',e=>{if(e.target.closest('a'))setTimeout(sync)});
+mq.addEventListener('change',sync);sync()}
 
 /* ---------- 字體 ---------- */
 let fs=LS.get('kfs2',null);if(fs==null)fs=LS.get('kfs',19)+1;const setFs=v=>{fs=Math.max(15,Math.min(26,v));document.documentElement.style.setProperty('--fs',fs+'px');LS.set('kfs2',fs)};
