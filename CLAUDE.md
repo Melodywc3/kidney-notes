@@ -6,7 +6,7 @@
 
 | 路徑 | 內容 |
 | --- | --- |
-| `index.html` | 頁首、目錄容器、11 個章節（`<section class="sec" id="s0"…"s11">`）的內容與自繪 SVG |
+| `index.html` | 頁首、目錄容器、13 個章節（`<section class="sec" id="s0"…"s12">`）的內容與自繪 SVG |
 | `css/style.css` | 全部樣式。顏色用 `:root` 的變數（`--pri` 深青、`--acc` 磚紅、`--m1/2/3` 標記色），亮暗主題用 `light-dark()` |
 | `js/app.js` | 題目渲染與批改、標記、目錄、字體、共筆圖庫與放大檢視 |
 | `data/questions.js` | 題庫 `window.QUESTIONS` |
