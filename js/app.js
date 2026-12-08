@@ -175,5 +175,7 @@ $('#lbX').onclick=()=>$('#lb').classList.remove('show');$('#lbPrev').onclick=()=
 $('#lb').addEventListener('click',e=>{if(e.target.id==='lb')$('#lb').classList.remove('show')});
 document.addEventListener('keydown',e=>{if(!$('#lb').classList.contains('show'))return;if(e.key==='ArrowLeft')lbShow(lbI-1);if(e.key==='ArrowRight')lbShow(lbI+1);if(e.key==='Escape')$('#lb').classList.remove('show')});
 
+/* 窄螢幕表格：每格標上欄名 */
+$$('table.stack').forEach(t=>{const h=$$('thead th',t).map(x=>x.textContent);$$('tbody tr',t).forEach(r=>[...r.children].forEach((c,i)=>{if(h[i])c.dataset.l=h[i]}))});
 renderGal();renderQuiz();toc();applyMarks();stats();
 }
