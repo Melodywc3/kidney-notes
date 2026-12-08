@@ -1,0 +1,527 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>腎臟生理互動講義</title>
+<meta name="claude:search" content="腎臟生理學互動講義，涵蓋尿液濃縮、逆流倍增、ADH、鉀鈣磷鎂、葡萄糖再吸收、酸鹼平衡與腎臟臨床。每段附示意圖與多種題型的檢核題（選擇、多選、是非、填空、計算、排序、配對、回想卡），可標記段落與題目並加註筆記。像一本可作答、可畫重點的電子讀書筆記。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="top">
+  <button class="tb" id="tocBtn" aria-label="開關目錄">目錄</button>
+  <h1>腎臟生理互動講義</h1><span class="sub">B12 生理 vol.15・林水龍老師 Kidney 第 2–4 堂</span>
+  <span class="sp"></span>
+  <span class="stat">作答 <b id="stA">0</b>/<b id="stN">0</b>・答對 <b id="stC">0</b></span>
+  <button class="tb" id="fsDn" aria-label="字體縮小">A−</button><button class="tb" id="fsUp" aria-label="字體放大">A＋</button>
+  <button class="tb" id="onlyMk" aria-pressed="false">只看標記</button>
+  <button class="tb" id="mkBtn">我的標記 <b id="mkN">0</b></button>
+</header>
+
+<div class="wrap" id="wrap">
+<nav class="toc" id="toc" aria-label="目錄"></nav>
+<main id="main">
+
+<section class="sec" id="s0" data-t="導讀與腎小管地圖">
+<h2>導讀：先看懂腎小管地圖</h2>
+<p class="lead">一句話主軸：<b>腎臟不主動搬水，它搬溶質（尤其是 Na⁺），水跟著滲透壓走；激素決定每一段要搬多少。</b>每段末尾有「檢核站」，題目標籤：<span class="tag c">自訂</span>依課堂內容設計，<span class="tag">國考型</span>依醫師國考常考點改寫（非原題原文），<span class="tag">Zuvio</span>為課堂原題。按每段右上角「☆ 標記」可畫重點並寫筆記。</p>
+<div class="blk mk" data-mk="s0-map" data-title="腎小管各段功能地圖">
+<h3>腎小管各段功能地圖 ★★</h3>
+<div class="two">
+<figure class="fig">
+<svg viewBox="0 0 680 410" role="img" aria-label="腎小管各段與主要轉運蛋白">
+<line x1="20" x2="620" y1="150" y2="150" stroke="var(--line)" stroke-width="2" stroke-dasharray="6 6"/>
+<text x="24" y="142" fill="var(--mute)">皮質</text><text x="24" y="170" fill="var(--mute)">髓質</text>
+<circle cx="70" cy="70" r="28" fill="var(--pri2)" stroke="var(--pri)" stroke-width="2"/><text x="70" y="118" text-anchor="middle" fill="var(--ink)" font-weight="700">腎絲球</text>
+<path d="M98 70 q15 -24 30 0 t30 0 t30 0 t30 0 L230 70" fill="none" stroke="var(--pri)" stroke-width="10" stroke-linecap="round"/>
+<path d="M230 70 V330" fill="none" stroke="var(--pri)" stroke-opacity=".55" stroke-width="6"/>
+<path d="M230 330 A35 35 0 0 0 300 330 V250" fill="none" stroke="var(--acc)" stroke-opacity=".55" stroke-width="6"/>
+<path d="M300 250 V120" fill="none" stroke="var(--acc)" stroke-width="12"/>
+<path d="M300 120 q12 -22 25 0 t25 0 t25 0 t25 0 t25 0 L460 120" fill="none" stroke="#c9a400" stroke-width="10" stroke-linecap="round"/>
+<path d="M460 120 V392" fill="none" stroke="#3f7fd6" stroke-width="12"/>
+<text x="160" y="24" text-anchor="middle" font-weight="700" fill="var(--ink)">近曲小管 PT</text><text x="160" y="42" text-anchor="middle" fill="var(--mute)">NHE3・SGLT2・AQP1・65% 水</text>
+<text x="220" y="210" text-anchor="end" font-weight="700" fill="var(--ink)">下降細支</text><text x="220" y="230" text-anchor="end" fill="var(--mute)">只透水（AQP1）</text>
+<text x="314" y="182" font-weight="700" fill="var(--ink)">粗上升支 TAL</text><text x="314" y="202" fill="var(--mute)">NKCC2・不透水</text><text x="314" y="222" fill="var(--acc)">furosemide 作用點</text>
+<text x="314" y="300" fill="var(--mute)">上升細支</text><text x="314" y="320" fill="var(--mute)">被動排 NaCl</text>
+<text x="380" y="74" text-anchor="middle" font-weight="700" fill="var(--ink)">遠曲小管 DCT</text><text x="380" y="92" text-anchor="middle" fill="var(--mute)">NCC・TRPV5・TRPM6</text>
+<text x="478" y="200" font-weight="700" fill="var(--ink)">集尿管</text><text x="478" y="220" fill="var(--mute)">主細胞：ENaC・ROMK</text><text x="478" y="240" fill="var(--mute)">AQP2（受 ADH 調控）</text><text x="478" y="260" fill="var(--mute)">間細胞：H⁺-ATPase</text><text x="478" y="280" fill="var(--mute)">aldosterone 調控</text>
+<text x="460" y="406" text-anchor="middle" fill="var(--ink)">→ 尿</text>
+</svg>
+<figcaption>自繪示意圖。延伸看圖：<a href="https://openstax.org/books/anatomy-and-physiology/pages/25-6-tubular-reabsorption">OpenStax A&amp;P 25.6 Tubular Reabsorption（Figure 25.17 各段分泌與再吸收）</a></figcaption>
+</figure>
+<div>
+<p>各段分工：<b>PT 回收大部分溶質與水；Henle 環建立髓質滲透壓梯度；DCT 調控鈣與鎂；集尿管受 ADH（水）與 aldosterone（Na⁺、K⁺、H⁺）調控。</b></p>
+<div class="scroll"><table class="stack"><thead><tr><th>段</th><th>回收／分泌</th><th>調控</th><th>藥物・疾病</th></tr></thead><tbody>
+<tr><td>PT</td><td>65% 水與 Na⁺、全部葡萄糖與胺基酸、80% HCO₃⁻、80% 磷、50–60% 鈣、約 50% 尿素；glutamine 產氨</td><td>Ang II↑NHE3；PTH、FGF23 抑制磷回收</td><td>SGLT2 抑制劑、acetazolamide、Type 2 RTA</td></tr>
+<tr><td>下降細支</td><td>只透水</td><td>—</td><td>管內越往下越濃</td></tr>
+<tr><td>TAL</td><td>NaCl（稀釋段）、20–25% 鈣、65% 鎂、NH₄⁺</td><td>PTH（claudin-16）</td><td>Furosemide、Bartter</td></tr>
+<tr><td>DCT</td><td>NaCl、鈣（主要調控點）、鎂</td><td>PTH、維生素 D、estrogen、klotho、EGF</td><td>Thiazide、Gitelman、抗 EGFR 藥</td></tr>
+<tr><td>集尿管</td><td>Na⁺ 回收、K⁺ 分泌、H⁺ 分泌、水與尿素（依需求）</td><td>Aldosterone、ADH</td><td>保鉀利尿劑、尿崩症、SIADH、Type 1/4 RTA</td></tr>
+</tbody></table></div>
+</div></div></div>
+<div class="quiz" data-sec="s0"></div>
+</section>
+
+<section class="sec" id="s1" data-t="水與滲透壓">
+<h2>一、水與滲透壓：尿能濃縮或稀釋到什麼程度</h2>
+<p class="lead">血漿滲透壓被鎖在約 285–300 mOsm/L。每天要排的溶質量大致固定（約 700 mOsm），腎臟靠調整「排多少水」守住這個數字。</p>
+<div class="blk mk" data-mk="s1-a" data-title="用鈉估算滲透壓">
+<h3>1. 用鈉估算血漿滲透壓 ★</h3>
+<p>細胞外液的陽離子幾乎都是 Na⁺，每個 Na⁺ 配一個陰離子（Cl⁻ 或 HCO₃⁻），所以粗估直接乘 2：140 × 2 ≈ 280 mOsm/L。</p>
+<div class="f">P<sub>osm</sub> = 2[Na⁺] + [BUN]/2.8 + [Glucose]/18　（BUN、Glucose 單位 mg/dL）</div>
+<p class="note"><b>考點：</b>正常人 Na⁺ 決定滲透壓；血糖控制不佳時葡萄糖成為另一個重要滲透物。</p>
+</div>
+<div class="blk mk" data-mk="s1-b" data-title="尿量極限 700 mOsm">
+<h3>2. 尿量的極限：700 mOsm 這個數字 ★★</h3>
+<div class="two"><div>
+<div class="scroll"><table><thead><tr><th>情況</th><th>尿滲透壓</th><th>每日尿量</th></tr></thead><tbody>
+<tr><td>最大濃縮（ADH 最強）</td><td>1200–1400</td><td>約 500 mL（700÷1400）</td></tr>
+<tr><td>一般</td><td>約 500</td><td>約 1400 mL</td></tr>
+<tr><td>最大稀釋（無 ADH）</td><td>約 30–50</td><td>約 23 L（700÷30）</td></tr>
+</tbody></table></div>
+</div><div>
+<ul>
+<li>上限 1400：尿最濃只能和<b>髓質最深處間質</b>一樣濃。</li>
+<li><b>寡尿</b> &lt; 500 mL/天（連最大濃縮都排不完廢物 → 氮血症）；<b>無尿</b> &lt; 100 mL/天。</li>
+<li>每天喝超過約 23 L 就超出最大稀釋能力 → 水中毒、低血鈉。</li>
+<li>每日過濾 180 L（GFR 125 mL/min），只有 1–2 L 成尿。</li>
+</ul></div></div>
+</div>
+<div class="blk mk" data-mk="s1-c" data-title="水跟著鈉走、各物質沿腎小管">
+<h3>3. 水跟著鈉走，各物質沿腎小管的命運</h3>
+<p>腎臟<b>沒有運水的幫浦</b>：回收 Na⁺ 造成滲透壓差，水經 aquaporin（穿細胞）或細胞間隙跟著走。各段回收水：PT 約 65%、Henle 環約 15%、集尿管由 ADH 決定（最多再約 16%）。</p>
+<div class="scroll"><table class="stack"><thead><tr><th>物質</th><th>沿腎小管</th><th>原因</th></tr></thead><tbody>
+<tr><td>Inulin</td><td>總量不變，濃度隨水被回收上升</td><td>只過濾不回收不分泌 → 測 GFR 的標準、用 TF/P 推算水回收</td></tr>
+<tr><td>Creatinine</td><td>總量略升到約 110%</td><td>PT 少量分泌 → creatinine clearance <b>稍高估</b> GFR</td></tr>
+<tr><td>Glucose</td><td>PT 前段歸零</td><td>SGLT2＋SGLT1 全部回收</td></tr>
+<tr><td>Urea</td><td>PT 降 → Henle 環升 → 集尿管降</td><td>尿素循環</td></tr>
+<tr><td>Na⁺</td><td>逐段下降，到集尿管 &lt; 1%</td><td>身體不分泌鈉（課堂圖上 Henle 段上升是畫錯，上升的是總 osmoles）</td></tr>
+</tbody></table></div>
+<p class="note"><b>考點：</b>PT 是<b>等滲透壓再吸收</b>，流過 PT 後仍約 300，ADH 對 PT 沒影響。糖尿病時多餘葡萄糖留在 PT 管腔，提高管內滲透壓，使水留在管腔 → 多尿。</p>
+</div>
+<div class="quiz" data-sec="s1"></div>
+</section>
+
+<section class="sec" id="s2" data-t="逆流倍增與尿素循環">
+<h2>二、逆流倍增、vasa recta 與尿素循環</h2>
+<p class="lead">要把尿濃縮到 1400，先得讓髓質間質變濃：皮質約 300 → 乳頭約 1200。<b>Henle 環建立梯度，尿素循環提高內髓質滲透壓，vasa recta 維持梯度，ADH 決定集尿管是否利用梯度回收水。</b></p>
+<div class="blk mk" data-mk="s2-a" data-title="逆流倍增機制">
+<h3>1. Henle 環兩支的通透性與逆流倍增 ★★</h3>
+<div class="two">
+<figure class="fig">
+<svg viewBox="0 0 700 450" role="img" aria-label="逆流倍增：越往髓質深處越濃" font-size="14">
+<line x1="20" x2="690" y1="150" y2="150" stroke="var(--line)" stroke-dasharray="5 5"/><line x1="20" x2="690" y1="230" y2="230" stroke="var(--line)" stroke-dasharray="5 5"/><line x1="20" x2="690" y1="310" y2="310" stroke="var(--line)" stroke-dasharray="5 5"/>
+<text x="20" y="114" fill="var(--mute)" font-size="12.5">皮質</text><text x="20" y="194" fill="var(--mute)" font-size="12.5">外髓質</text><text x="20" y="274" fill="var(--mute)" font-size="12.5">內髓質</text><text x="20" y="354" fill="var(--mute)" font-size="12.5">乳頭</text>
+<text x="165" y="50" text-anchor="middle" font-weight="700" fill="var(--ink)">下降支</text><text x="275" y="50" text-anchor="middle" font-weight="700" fill="var(--ink)">上升支</text><text x="420" y="50" text-anchor="middle" font-weight="700" fill="var(--ink)">間質</text><text x="580" y="50" text-anchor="middle" font-weight="700" fill="var(--ink)">集尿管（有 ADH）</text>
+<path d="M165 64V350A55 55 0 0 0 275 350V64" fill="none" stroke="var(--pri)" stroke-opacity=".22" stroke-width="40"/>
+<path d="M580 64V400" fill="none" stroke="#3f7fd6" stroke-opacity=".22" stroke-width="40"/>
+<g text-anchor="middle" fill="var(--ink)"><text x="165" y="114">300</text><text x="165" y="194">600</text><text x="165" y="274">900</text><text x="165" y="354">1200</text><text x="275" y="114">100</text><text x="275" y="194">400</text><text x="275" y="274">700</text><text x="275" y="354">1000</text><text x="580" y="114">300</text><text x="580" y="194">600</text><text x="580" y="274">900</text><text x="580" y="354">1200</text></g>
+<g text-anchor="middle" fill="var(--ink)" font-weight="700"><text x="420" y="114">300</text><text x="420" y="194">600</text><text x="420" y="274">900</text><text x="420" y="354">1200</text></g>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="var(--mute)"/></marker></defs>
+<g stroke="var(--mute)" stroke-width="1.4" fill="none"><path d="M143 130H105" marker-end="url(#ar)"/><path d="M143 210H105" marker-end="url(#ar)"/><path d="M143 290H105" marker-end="url(#ar)"/><path d="M297 130H337" marker-end="url(#ar)"/><path d="M297 210H337" marker-end="url(#ar)"/><path d="M297 290H337" marker-end="url(#ar)"/><path d="M558 214H500" marker-end="url(#ar)"/><path d="M558 300H500" marker-end="url(#ar)"/><path d="M580 402V426" marker-end="url(#ar)"/></g>
+<g font-size="12.5" fill="var(--mute)"><text x="100" y="215" text-anchor="end">H₂O</text><text x="342" y="215">NaCl</text><text x="496" y="234" text-anchor="end">H₂O（AQP2）</text><text x="496" y="320" text-anchor="end">尿素（UT-A1/A3）</text></g>
+<text x="580" y="444" text-anchor="middle" font-weight="700" fill="var(--ink)">最濃的尿 ≈ 1200</text><text x="20" y="444" fill="var(--mute)" font-size="12.5">單位 mOsm/L，示意值</text>
+</svg>
+<figcaption>同一深度：下降支與間質滲透壓相同（水移出）；上升支比間質低約 200（NaCl 移出）；集尿管在 ADH 作用下持續回收水，最後與乳頭滲透壓相同。延伸看圖：<a href="https://books.byui.edu/bio_265_anatomy_phy_II/732___urine_concentr">BYU-Idaho（OpenStax 改編）Urine Concentration</a></figcaption>
+</figure>
+<div>
+<div class="scroll"><table><thead><tr><th></th><th>下降支（細）</th><th>上升支</th></tr></thead><tbody>
+<tr><td>對水</td><td>通透（AQP1）</td><td><b>不通透</b></td></tr><tr><td>對 Na⁺</td><td>不通透</td><td>回收：細段被動、粗段主動</td></tr><tr><td>管內</td><td>越往下越濃</td><td>越往上越稀，頂端 &lt; 100</td></tr></tbody></table></div>
+<p><b>TAL</b>：基底側 Na⁺/K⁺-ATPase 耗能，頂端 <b>NKCC2</b>（Na⁺、K⁺、2Cl⁻）運輸 NaCl；ROMK 把 K⁺ 送回管腔讓 NKCC2 能持續運作；Cl⁻ 經 CLC-Kb/barttin 出去。</p>
+<ol><li>起初管內外都是 300。</li><li>上升支將 NaCl 送到間質 → 間質變濃、上升支變稀。</li><li>下降支的水被濃間質吸走 → 下降支也變濃。</li><li>新濾液流入，將已濃縮的液體往彎處推進。</li><li>重複上述步驟：每層橫向差約 200（橫向梯度），沿 U 管累加成 1200（垂直梯度）。</li></ol>
+<p class="note"><b>考點：</b>Furosemide 抑制 NKCC2 → 同時失去濃縮與最大稀釋能力。</p>
+</div></div>
+</div>
+<div class="blk mk" data-mk="s2-b" data-title="Vasa recta 逆流交換">
+<h3>2. Vasa recta：逆流交換器 ★★</h3>
+<div class="two"><div>
+<p>髓質需要血流供氧，但一般微血管會把鹽和尿素沖走。Vasa recta 的解法是<b>也排成 U 型、跟 Henle 環平行</b>：往下走水出、鹽與尿素進；往上走反過來還回去，兩段互相抵消，血液帶走的溶質很少。血流慢、壓力低（可低於 10 mmHg），周圍有 pericyte 調節。</p>
+<p class="clin"><b>臨床：</b>髓質血流太快會把溶質沖走（washout），濃縮能力下降。</p>
+</div><div class="scroll"><table><thead><tr><th></th><th>逆流倍增</th><th>逆流交換</th></tr></thead><tbody>
+<tr><td>結構</td><td>Henle 環</td><td>Vasa recta</td></tr><tr><td>角色</td><td><b>建立</b>梯度（耗能）</td><td><b>維持</b>梯度（被動）</td></tr><tr><td>選擇性</td><td>兩支通透性不同</td><td>無選擇性</td></tr></tbody></table></div></div>
+</div>
+<div class="blk mk" data-mk="s2-c" data-title="尿素循環">
+<h3>3. 尿素循環 ★★</h3>
+<ol><li><b>PT</b>：回收約 50%，但水回收更多，管內尿素濃度反而上升。</li><li><b>Henle 細段</b>：經 <b>UT-A2</b> 從間質分泌回管腔，到 TAL 時總量回到約 100%。</li><li><b>TAL→DCT→皮質集尿管</b>：不透尿素，水在 ADH 下被抽走 → 尿素越來越濃。</li><li><b>內髓質集尿管</b>：ADH 活化 <b>UT-A1/UT-A3</b>，尿素回到間質（約 80%）。</li><li>回收比分泌多 → 尿素<b>累積在內髓質</b>（600–700 mM），約撐起內髓質一半的高滲。</li></ol>
+<p class="clin"><b>臨床：</b>蛋白質攝取太少 → 尿素不足 → 濃縮能力下降（如夜尿）。外髓質靠 NKCC2 的 NaCl，內髓質濃度變化最大的是尿素。</p>
+</div>
+<div class="quiz" data-sec="s2"></div>
+</section>
+
+<section class="sec" id="s3" data-t="ADH、SIADH、尿崩症">
+<h2>三、ADH：決定尿要濃還是稀的開關</h2>
+<p class="lead">ADH ＝ vasopressin ＝ AVP。下視丘製造、腦下垂體後葉儲存；血漿滲透壓升高或體液不足時釋放，在集尿管增加水的通透性。</p>
+<div class="blk mk" data-mk="s3-a" data-title="ADH 作用機制 V2-cAMP-AQP2">
+<h3>1. 作用機制：V₂ → cAMP → AQP2 ★★</h3>
+<div class="two">
+<figure class="fig">
+<svg viewBox="0 0 640 300" role="img" aria-label="ADH 在主細胞的作用路徑" font-size="13">
+<rect x="160" y="40" width="320" height="220" rx="18" fill="var(--pri2)" stroke="var(--pri)" stroke-width="2"/>
+<text x="320" y="30" text-anchor="middle" font-weight="700" fill="var(--ink)">集尿管主細胞</text>
+<text x="70" y="30" text-anchor="middle" fill="var(--mute)">血液／間質側</text><text x="565" y="30" text-anchor="middle" fill="var(--mute)">管腔（尿）</text>
+<defs><marker id="ar2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="var(--ink)"/></marker></defs>
+<rect x="152" y="78" width="16" height="26" rx="4" fill="var(--acc)"/><text x="140" y="74" text-anchor="end" fill="var(--ink)" font-weight="700">V₂ 受體</text>
+<path d="M30 91H148" stroke="var(--ink)" stroke-width="1.5" marker-end="url(#ar2)"/><text x="30" y="108" fill="var(--acc)" font-weight="700">ADH</text>
+<g fill="var(--ink)"><text x="190" y="96">Gs → adenylyl cyclase</text><text x="190" y="136">ATP → cAMP ↑</text><text x="190" y="176">PKA（＋CREB 轉錄）</text></g>
+<g stroke="var(--ink)" stroke-width="1.3" marker-end="url(#ar2)"><path d="M240 102V118"/><path d="M240 142V158"/><path d="M330 172H372"/></g>
+<circle cx="392" cy="150" r="13" fill="var(--paper)" stroke="#3f7fd6" stroke-width="3"/><circle cx="410" cy="196" r="13" fill="var(--paper)" stroke="#3f7fd6" stroke-width="3"/><text x="400" y="234" text-anchor="middle" fill="var(--mute)">AQP2 囊泡</text>
+<path d="M420 146H466" stroke="#3f7fd6" stroke-width="1.6" marker-end="url(#ar2)" stroke-dasharray="4 3"/>
+<g fill="#3f7fd6"><rect x="472" y="96" width="16" height="22" rx="4"/><rect x="472" y="136" width="16" height="22" rx="4"/><rect x="472" y="176" width="16" height="22" rx="4"/></g>
+<text x="500" y="88" fill="#3f7fd6" font-weight="700">AQP2</text>
+<path d="M630 150H494" stroke="var(--pri)" stroke-width="2.5" marker-end="url(#ar2)"/><text x="570" y="142" text-anchor="middle" fill="var(--pri)" font-weight="700">H₂O</text>
+<g fill="var(--mute)"><rect x="152" y="206" width="16" height="22" rx="4"/></g>
+<path d="M150 218H40" stroke="var(--pri)" stroke-width="2.5" marker-end="url(#ar2)"/><text x="96" y="240" text-anchor="middle" fill="var(--pri)" font-weight="700">H₂O（AQP3/4）</text>
+<text x="320" y="285" text-anchor="middle" fill="var(--mute)">內髓質段另有 UT-A1/A3：ADH 同時增加尿素回收</text>
+</svg>
+<figcaption>自繪示意圖。延伸看圖：<a href="https://openstax.org/books/anatomy-and-physiology/pages/25-6-tubular-reabsorption">OpenStax 25.6（Aquaporin water channel 圖）</a></figcaption>
+</figure>
+<div>
+<ol><li>ADH 從血液側結合主細胞 <b>V₂ 受體</b>（Gs）。</li><li>adenylyl cyclase → cAMP ↑ → PKA。</li><li>AQP2 囊泡插到<b>管腔側</b>膜上（快）；CREB 促進 AQP2 轉錄（慢）。</li><li>水經 AQP2 進細胞，再由基底側常駐的 <b>AQP3、AQP4</b> 回血液。</li></ol>
+<p>AQP1、3、4 一直都在（constitutive）；<b>只有 AQP2 受 ADH 調控</b>。<b>V₁</b> 在血管平滑肌（Gq）使血管收縮，故名「血管加壓素」。</p>
+<div class="scroll"><table><thead><tr><th>段</th><th>ADH 最大作用</th><th>無 ADH</th></tr></thead><tbody>
+<tr><td>PT</td><td colspan="2">約 300，等滲，不受 ADH 影響</td></tr><tr><td>上升支</td><td colspan="2">越往上越稀，不受 ADH 影響</td></tr><tr><td>集尿管</td><td>尿可達 1200–1400</td><td>不透水，尿約 50</td></tr><tr><td>尿量</td><td>0.2–0.3 mL/min</td><td>約 20 mL/min（GFR 的 16%）</td></tr></tbody></table></div>
+</div></div>
+</div>
+<div class="blk mk" data-mk="s3-b" data-title="影響 ADH 分泌因素">
+<h3>2. ADH 分泌的調控與影響因素 ★★</h3>
+<div class="two"><div>
+<ul><li>滲透壓高於約 280 開始分泌，越高越多；低於約 280 關掉。</li><li>濃縮有上限（V₂/cAMP 飽和、尿不能比乳頭更濃）→ 因此另需<b>口渴</b>增加攝水。</li><li>滲透壓感受器在<b>下視丘前部（終板血管器 OVLT 一帶）</b>。</li><li>體液不足時曲線左移、變陡：<b>嚴重體積不足優先於滲透壓</b>。</li></ul>
+</div><div class="scroll"><table><thead><tr><th>增加 ADH</th><th>減少 ADH</th></tr></thead><tbody>
+<tr><td><b>血漿滲透壓↑（最重要）</b></td><td>血漿滲透壓↓</td></tr><tr><td>體液不足、低血壓</td><td>體液過多</td></tr><tr><td>噁心、疼痛、情緒、驚嚇；久站</td><td><b>酒精</b></td></tr><tr><td>carbamazepine、clofibrate、SSRI</td><td></td></tr></tbody></table></div></div>
+</div>
+<div class="blk mk" data-mk="s3-c" data-title="SIADH 與尿崩症">
+<h3>3. SIADH vs 尿崩症 ★★</h3>
+<div class="two"><div>
+<p><b>SIADH</b>：滲透壓已 &lt; 280 仍分泌 ADH → 水過度保留 → <b>低血鈉（&lt;135）、低滲（260–270）</b>、尿不適當地濃、尿鈉高、<b>外觀體液正常（euvolemic）</b>——多餘的水分散全身，體液略多又抑制 aldosterone，排鈉照常（「排鈉正常、水回收太多」）。原因：腦病、肺病（小細胞肺癌）、疼痛、噁心、藥物。</p>
+<p class="clin"><b>臨床：</b>V₂ 拮抗劑（vaptan 類）造成「aquaresis」只排水不排鈉，可矯正低血鈉。</p>
+</div><div class="scroll"><table><thead><tr><th></th><th>中樞性尿崩</th><th>腎源性尿崩</th></tr></thead><tbody>
+<tr><td>問題</td><td>做不出 ADH</td><td>有 ADH，腎臟沒反應</td></tr><tr><td>原因</td><td>腦瘤、外傷、神經外科手術後</td><td><b>鋰鹽</b>、AVPR2／AQP2 突變</td></tr><tr><td>血中 ADH</td><td>低</td><td>正常或高</td></tr><tr><td>給 desmopressin</td><td><b>尿變濃、尿量減少</b></td><td>無效</td></tr><tr><td>可用藥</td><td>desmopressin</td><td>thiazide（可減少尿量）、停鋰</td></tr></tbody></table></div></div>
+<p class="note"><b>國考常見比較：</b>SIADH＝尿太濃＋血太稀；尿崩症＝尿太稀＋血偏濃。心因性多喝水也是稀尿，但血漿滲透壓<b>偏低</b>，尿崩症則<b>偏高</b>。鋰鹽：抑制性 G 蛋白 → cAMP↓ → AQP2↓。</p>
+</div>
+<div class="quiz" data-sec="s3"></div>
+</section>
+
+<section class="sec" id="s4" data-t="利尿與自由水清除率">
+<h2>四、利尿與 free water clearance</h2>
+<p class="lead">尿多只有兩條路：<b>少了 ADH（水性利尿）</b>，或<b>管腔多了回收不了的溶質（滲透性利尿）</b>。Free water clearance 表示腎臟排出（正值）或保留（負值）的自由水量。</p>
+<div class="blk mk" data-mk="s4-a" data-title="水性利尿 vs 滲透性利尿">
+<h3>1. 水性 vs 滲透性利尿 ★★</h3>
+<div class="scroll"><table class="stack"><thead><tr><th></th><th>水性利尿</th><th>滲透性利尿</th></tr></thead><tbody>
+<tr><td>原因</td><td>ADH 不足或無效</td><td>管腔多了溶質（葡萄糖、大量鈉、mannitol）</td></tr>
+<tr><td>主要受影響</td><td>集尿管（約 16% 的水）</td><td><b>近曲小管</b>（60–70% 的水，影響更大）</td></tr>
+<tr><td>尿</td><td>大量、很稀、多為 free water</td><td>大量、接近等張、溶質排泄增加</td></tr>
+<tr><td>例子</td><td>尿崩症、精神性多喝水（一天可 20–30 L）</td><td>糖尿病高血糖、大量吃鹽、休克大量輸生理食鹽水後</td></tr>
+<tr><td>危險</td><td>水中毒、低血鈉、昏迷</td><td>嚴重脫水，糖尿病可昏迷</td></tr></tbody></table></div>
+</div>
+<div class="blk mk" data-mk="s4-b" data-title="Free water clearance 計算">
+<h3>2. Free water clearance ★★</h3>
+<div class="two"><div>
+<p>尿量可分成兩部分：<b>C<sub>osm</sub></b>＝若尿和血漿一樣濃，排掉這些溶質需要的體積（一定為正）；<b>C<sub>H₂O</sub></b>＝在那杯等張尿之外，多排（正）或留住（負）的純水。</p>
+<div class="f">V = C<sub>osm</sub> + C<sub>H₂O</sub>　；　C<sub>osm</sub> = U<sub>osm</sub>×V / P<sub>osm</sub>　；　C<sub>H₂O</sub> = V(1 − U<sub>osm</sub>/P<sub>osm</sub>)</div>
+<ul><li>低張尿 → C<sub>H₂O</sub> 正值（ADH 低、尿崩症）</li><li>等張尿 → 0（如 loop 利尿劑）</li><li>高張尿 → 負值（ADH 高、SIADH）</li></ul>
+</div>
+<figure class="fig" aria-label="兩人溶質排出量相同，差在自由水">
+<div style="font-size:.85rem;font-weight:700;margin-bottom:8px">兩人每分鐘排出的溶質一樣（C<sub>osm</sub> 都 = 2.33 mL/min），差別在 free water</div>
+<div style="font-size:.82rem;margin:6px 0 2px">抗利尿：U 1400、V 0.5 → C<sub>H₂O</sub> = −1.83</div>
+<div style="display:flex;height:30px;border-radius:6px;overflow:hidden"><div style="width:10%;background:var(--pri);color:var(--paper);font-size:.72rem;display:grid;place-items:center">C<sub>osm</sub></div><div style="width:7.8%;background:repeating-linear-gradient(45deg,var(--acc2),var(--acc2) 4px,var(--paper) 4px,var(--paper) 8px);border:2px dashed var(--acc)"></div></div>
+<div style="font-size:.72rem;color:var(--mute)">實際尿量 0.5 只到 C<sub>osm</sub> 的一部分，虛線＝被留住的水</div>
+<div style="font-size:.82rem;margin:10px 0 2px">利尿：U 30、V 23.3 → C<sub>H₂O</sub> = +20.97</div>
+<div style="display:flex;height:30px;border-radius:6px;overflow:hidden"><div style="width:10%;background:var(--pri)"></div><div style="width:90%;background:#3f7fd6;color:#fff;font-size:.75rem;display:grid;place-items:center">free water 20.97 mL/min</div></div>
+<figcaption>依課堂數據繪製（P<sub>osm</sub> 300）。</figcaption>
+</figure></div>
+<p class="note"><b>考點：</b>國考常給 U<sub>osm</sub>、P<sub>osm</sub>、尿量請你算 C<sub>H₂O</sub> 並判斷 ADH 高低。</p>
+</div>
+<div class="quiz" data-sec="s4"></div>
+</section>
+
+<section class="sec" id="s5" data-t="鉀與 TTKG">
+<h2>五、鉀的恆定與 TTKG</h2>
+<p class="lead">鉀 98% 在細胞內。<b>腎臟調控鉀的關鍵在「分泌」：晚期遠曲小管與皮質集尿管主細胞，主要調控激素為 aldosterone。</b></p>
+<div class="blk mk" data-mk="s5-a" data-title="主細胞排鉀機制">
+<h3>1. 主細胞排鉀機制 ★★</h3>
+<div class="two">
+<figure class="fig">
+<svg viewBox="0 0 640 290" role="img" aria-label="主細胞排鉀機制" font-size="13">
+<rect x="160" y="40" width="320" height="210" rx="18" fill="var(--pri2)" stroke="var(--pri)" stroke-width="2"/>
+<text x="70" y="30" text-anchor="middle" fill="var(--mute)">血液側</text><text x="565" y="30" text-anchor="middle" fill="var(--mute)">管腔（帶負電）</text><text x="320" y="30" text-anchor="middle" font-weight="700" fill="var(--ink)">主細胞</text>
+<defs><marker id="ar3" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="var(--ink)"/></marker></defs>
+<circle cx="160" cy="150" r="18" fill="var(--paper)" stroke="var(--acc)" stroke-width="3"/><text x="160" y="155" text-anchor="middle" font-size="11" fill="var(--acc)" font-weight="700">ATP</text>
+<path d="M140 138H50" stroke="var(--ink)" stroke-width="1.6" marker-end="url(#ar3)"/><text x="60" y="130" fill="var(--ink)">3 Na⁺</text>
+<path d="M50 166H140" stroke="var(--ink)" stroke-width="1.6" marker-end="url(#ar3)"/><text x="60" y="188" fill="var(--ink)">2 K⁺</text>
+<text x="100" y="222" text-anchor="middle" fill="var(--mute)">Na⁺/K⁺-ATPase</text>
+<rect x="472" y="96" width="16" height="26" rx="4" fill="var(--pri)"/><path d="M630 109H494" stroke="var(--pri)" stroke-width="2.2" marker-end="url(#ar3)"/><text x="570" y="100" text-anchor="middle" fill="var(--pri)" font-weight="700">Na⁺（ENaC）</text>
+<rect x="472" y="178" width="16" height="26" rx="4" fill="var(--acc)"/><path d="M494 191H630" stroke="var(--acc)" stroke-width="2.2" marker-end="url(#ar3)"/><text x="570" y="216" text-anchor="middle" fill="var(--acc)" font-weight="700">K⁺（ROMK/BK）</text>
+<g fill="var(--ink)" text-anchor="middle"><text x="320" y="84" font-weight="700">Aldosterone → 核內受體</text><text x="320" y="108">ENaC ↑、Na⁺/K⁺ 幫浦 ↑</text><text x="320" y="160">胞內 K⁺ ↑</text><text x="320" y="182">管腔負電位 → K⁺ 分泌</text></g>
+<text x="320" y="276" text-anchor="middle" fill="var(--mute)">抑制 ENaC（amiloride）或 aldosterone（spironolactone）→ 排鉀↓（保鉀）</text>
+</svg>
+<figcaption>自繪示意圖。延伸閱讀：<a href="https://openstax.org/books/anatomy-and-physiology-2e/pages/26-3-electrolyte-balance">OpenStax A&amp;P 2e 26.3 Electrolyte Balance</a></figcaption>
+</figure>
+<div>
+<p><b>Aldosterone ↑ → ENaC ↑ → 吸 Na⁺ ↑ → 管腔變負＋胞內 K⁺ ↑ → 排 K⁺ ↑</b></p>
+<ul><li>再吸收鉀：PT（最多）、TAL（NKCC2）、間細胞 H⁺/K⁺-ATPase。分泌：主細胞。</li><li><span class="k">Loop、thiazide → 低血鉀</span>：上游不吸鈉，更多 Na⁺ 與流量到主細胞；脫水再活化 aldosterone。</li><li>保鉀利尿劑（amiloride、spironolactone）可能高血鉀。</li><li><b>酸中毒</b>：細胞以 K⁺ 換 H⁺ 往外移；間細胞排 H⁺ 時同時回收 K⁺ → 高血鉀加重。</li><li>移入細胞：insulin、β₂ 刺激、鹼中毒（高血鉀急救用 insulin＋glucose、β₂ agonist）。</li></ul>
+</div></div>
+</div>
+<div class="blk mk" data-mk="s5-b" data-title="aldosterone paradox 與鈉攝取">
+<h3>2. 為什麼有人 aldosterone 很高卻不低血鉀？ ★★</h3>
+<div class="scroll"><table class="stack"><thead><tr><th>情境</th><th>Ang II</th><th>Aldosterone</th><th>結果</th></tr></thead><tbody>
+<tr><td>Primary aldosteronism</td><td>低</td><td>高</td><td>遠端大量吸鈉排鉀 → <b>高血壓＋低血鉀</b>、TTKG 高</td></tr>
+<tr><td>體液不足（RAAS 全開）</td><td>高</td><td>高</td><td>Ang II 讓近端先把 Na⁺ 收走 → 到 ENaC 的 Na⁺ 少 → <b>不太低血鉀</b></td></tr></tbody></table></div>
+<p>結論：<b>排鉀是 ENaC 功能依賴的</b>，Ang II 間接抑制排鉀。高鹽飲食一面抑制 aldosterone（排鉀↓），一面讓遠端流速↑（把 K⁺ 沖走、BK↑，排鉀↑），兩者抵消，<b>吃多少鹽對排鉀影響不大</b>。</p>
+<p class="clin"><b>臨床：</b>腎功能正常的高血壓病人建議高鉀飲食（促進排鈉、降壓、降中風風險）；腎病病人要小心高血鉀。</p>
+</div>
+<div class="blk mk" data-mk="s5-c" data-title="TTKG">
+<h3>3. TTKG ★</h3>
+<div class="two"><div>
+<div class="f">TTKG = ([K⁺]<sub>U</sub>/[K⁺]<sub>S</sub>) ÷ (Osm<sub>U</sub>/Osm<sub>S</sub>)</div>
+<p>除以滲透壓比：尿中 K⁺ 被髓質集尿管「濃縮」過，用 Osm<sub>U</sub>/Osm<sub>S</sub> 扣回，估皮質集尿管（與血漿等張）的 K⁺。使用條件：<b>尿 Na⁺ &gt; 25</b>、<b>Osm<sub>U</sub> &gt; Osm<sub>S</sub></b>。</p>
+</div><div class="scroll"><table><thead><tr><th>TTKG</th><th>意義</th></tr></thead><tbody>
+<tr><td>6–12</td><td>aldosterone 作用正常</td></tr><tr><td>&gt; 10</td><td>作用強：高鉀飲食正常；高血壓＋低血鉀 → 想 primary aldosteronism</td></tr><tr><td>&lt; 5–7（高血鉀時）</td><td>aldosterone 不足或抗性 → 給予 9α-fludrocortisone：升到 &gt;10 是缺乏，不變是腎小管抗性</td></tr></tbody></table></div></div>
+<p class="note"><b>考點：</b>低血鉀而 TTKG 很低 → 腎臟在保鉀，鉀從<b>腎外</b>流失（嘔吐、腹瀉、移入細胞）。</p>
+</div>
+<div class="quiz" data-sec="s5"></div>
+</section>
+
+<section class="sec" id="s6" data-t="鈣與磷">
+<h2>六、鈣與磷：PTH、維生素 D、FGF23、klotho</h2>
+<p class="lead"><b>PTH 在腎臟讓鈣回收、讓磷排出；在骨頭讓鈣、磷一起釋出。</b></p>
+<div class="blk mk" data-mk="s6-a" data-title="腎臟處理鈣">
+<h3>1. 血鈣型態與腎臟處理鈣 ★★</h3>
+<div class="two"><div>
+<p>約 50% 與白蛋白結合（不過濾）、約 50% 可擴散，以<b>游離鈣</b>為主（真正有作用）。醫院常測總鈣。</p>
+<p class="note"><b>考點：</b>過度換氣 → 鹼血症 → 白蛋白釋出 H⁺、結合更多 Ca²⁺ → 游離鈣↓（總鈣不變）→ 手腳抽筋（carpopedal spasm）。</p>
+<p>鈣只過濾與再吸收、<b>不分泌</b>。</p>
+<p class="clin"><b>臨床：</b>高血鈣先想脫水（PT 回收鈉水時鈣跟著回收）→ 先輸生理食鹽水。</p>
+</div><div class="scroll"><table class="stack"><thead><tr><th>段</th><th>佔比</th><th>路徑</th><th>調控</th></tr></thead><tbody>
+<tr><td>PT</td><td>50–60%</td><td>80% 細胞旁（跟著鈉水）</td><td>體積狀態</td></tr>
+<tr><td>TAL</td><td>20–25%</td><td>一半經 <b>claudin-16</b>，靠管腔正電位</td><td>PTH；NKCC2 決定正電位</td></tr>
+<tr><td>DCT</td><td>約 5–10%，主要調控點</td><td>穿細胞：<b>TRPV5</b></td><td>PTH、維生素 D、estrogen、klotho</td></tr></tbody></table></div></div>
+<p>Loop 利尿劑／Bartter → TAL 正電位消失 → <b>尿鈣↑</b>；Thiazide／Gitelman → <b>尿鈣↓</b>（預防含鈣腎結石）。停經後 estrogen 不足 → TRPV5↓ → 骨質疏鬆。</p>
+</div>
+<div class="blk mk" data-mk="s6-b" data-title="磷與 TRP">
+<h3>2. 腎臟處理磷與 TRP ★</h3>
+<div class="two"><div>
+<p>約 1/3 磷可過濾，濾液約 90% 被回收，<b>80% 在 PT</b>（NaPi-2a、NaPi-2c）。<b>PTH 與 FGF23 都讓 NaPi-2a 被分解</b> → 尿磷↑。</p>
+<ul><li>PTH：PKA/PKC → NHERF-1 磷酸化 → NaPi-2a 移除分解。</li><li>FGF23＋<b>klotho（共受體）</b> → ERK1/2 → SGK1 → NHERF-1 磷酸化。</li></ul>
+</div><div>
+<div class="f">TRP = 1 − (U<sub>PO₄</sub>/S<sub>PO₄</sub>) ÷ (U<sub>Cr</sub>/S<sub>Cr</sub>)</div>
+<p>正常約 90%；副甲狀腺機能亢進或 PT 病變 → 50–60%。以前無法測 PTH 時用 TRP 估（老師：「或許哪年考個計算」）。</p></div></div>
+</div>
+<div class="blk mk" data-mk="s6-c" data-title="鈣磷調控者總表">
+<h3>3. 四大調控者 ★★</h3>
+<div class="scroll"><table class="stack"><thead><tr><th>因子</th><th>來源</th><th>腎・鈣</th><th>腎・磷</th><th>腸道</th><th>骨</th></tr></thead><tbody>
+<tr><td>PTH</td><td>副甲狀腺</td><td>回收↑</td><td>回收↓</td><td>間接↑（活化維生素 D）</td><td>鈣磷一起釋出</td></tr>
+<tr><td>1,25(OH)₂D₃</td><td>PT 1α-hydroxylase</td><td>回收↑</td><td>經 klotho 回收↓</td><td>鈣、磷吸收↑</td><td>骨化</td></tr>
+<tr><td>Estrogen</td><td>卵巢</td><td>回收↑</td><td>—</td><td>鈣吸收↑</td><td>保護骨質</td></tr>
+<tr><td>FGF23</td><td>骨</td><td>影響小</td><td>回收↓</td><td>—</td><td>—</td></tr>
+<tr><td>Klotho</td><td>腎</td><td>回收↑</td><td>回收↓</td><td>—</td><td>—</td></tr></tbody></table></div>
+<p>記法：PTH 在腎對鈣磷<b>相反</b>、在骨<b>相同</b>；維生素 D 對鈣腸腎都「收」，對磷「腸收腎排」。Klotho 又叫「不老蛋白」。</p>
+</div>
+<div class="blk mk" data-mk="s6-d" data-title="CKD 鈣磷變化順序">
+<h3>4. CKD 的變化順序 ★★</h3>
+<ol><li><b>最早：klotho↓</b></li><li><b>FGF23↑</b>（早於 PTH）→ 接著 <b>PTH↑</b>：多排磷，早期血磷仍正常</li><li>1,25(OH)₂D₃↓ → 腸道鈣吸收↓ → 血鈣↓ → 更刺激 PTH（次發性副甲狀腺機能亢進）</li><li><b>中後期：GFR 太低，代償不住 → 血磷↑</b></li></ol>
+<p class="clin"><b>臨床：</b>高血磷與血管鈣化、心血管病有關；FGF23 升高與左心室肥厚有關；加工食品含大量磷酸鹽。</p>
+</div>
+<div class="quiz" data-sec="s6"></div>
+</section>
+
+<section class="sec" id="s7" data-t="鎂、Gitelman vs Bartter">
+<h2>七、鎂，以及 Gitelman 與 Bartter</h2>
+<p class="lead">鎂是例外：<b>約 65% 在 TAL 回收（細胞旁、claudin-16），不是在 PT</b>。DCT 以 TRPM6 微調，EGF 經 EGFR 增加 TRPM6。</p>
+<div class="blk mk" data-mk="s7-a" data-title="鎂的處理">
+<h3>1. 鎂 ★★</h3>
+<ul><li>TAL：claudin-16，靠管腔正電位推動，PTH 促進。</li><li>DCT：<b>TRPM6</b>；EGF → EGFR → HNF1B 轉錄 → 鎂通道表現。</li><li class="k">抗 EGFR 標靶藥（如 cetuximab）→ 低血鎂。</li><li>低血鎂多見於加護病房、營養不良；鎂是 ATP 相關酵素輔因子，缺乏會虛弱。</li></ul>
+</div>
+<div class="blk mk" data-mk="s7-b" data-title="Bartter vs Gitelman">
+<h3>2. Bartter 與 Gitelman 症候群 ★★</h3>
+<p>共同點：失鹽 → 體液不足 → 續發 renin–aldosterone↑ → <b>低血鉀、代謝性鹼中毒、血壓正常或偏低</b>（與 primary aldosteronism 的高血壓相反）。</p>
+<div class="scroll"><table class="stack"><thead><tr><th></th><th>Bartter</th><th>Gitelman</th></tr></thead><tbody>
+<tr><td>缺陷</td><td>TAL（NKCC2、ROMK、CLC-Kb、barttin）</td><td>DCT <b>NCC</b></td></tr><tr><td>像哪種利尿劑</td><td>Loop</td><td>Thiazide</td></tr><tr><td>尿鈣</td><td>正常或偏高</td><td><b>偏低</b></td></tr><tr><td>血鎂</td><td>多正常</td><td><b>低</b>（TRPM6 下調）</td></tr><tr><td>發病</td><td>較早、較重</td><td>青少年、成人，較輕</td></tr></tbody></table></div>
+<p class="note"><b>重點：Gitelman ＝ 低血鎂＋低尿鈣。</b>低尿鈣機轉有爭議：體液不足使 PT 多回收鈣（但 Bartter 的 TAL 鈣回收同時壞了，所以沒有低尿鈣）；或 TRPV5 增強。<br><b>國考陷阱：</b>低血鉀＋鹼中毒，先看血壓：高 → aldosterone 過多；正常或低 → 嘔吐、利尿劑、Bartter/Gitelman；再看尿鈣、血鎂。</p>
+</div>
+<div class="quiz" data-sec="s7"></div>
+</section>
+
+<section class="sec" id="s8" data-t="葡萄糖與 SGLT2">
+<h2>八、葡萄糖：Tm、splay、SGLT 與糖尿病腎病變</h2>
+<p class="lead">過濾的葡萄糖<b>在 PT 前段（約前 25%）就幾乎全收回</b>。血糖超過轉運上限才出現糖尿。</p>
+<div class="blk mk" data-mk="s8-a" data-title="Tm 與 splay">
+<h3>1. Filtered load、Tm 與 splay ★★</h3>
+<div class="two">
+<figure class="fig">
+<svg viewBox="0 0 640 360" role="img" aria-label="葡萄糖滴定曲線" font-size="12.5">
+<g stroke="var(--line)"><line x1="70" x2="600" y1="300" y2="300"/><line x1="70" x2="70" y1="20" y2="300"/><line x1="70" x2="600" y1="232.5" y2="232.5" stroke-dasharray="3 4"/><line x1="70" x2="600" y1="165" y2="165" stroke-dasharray="3 4"/><line x1="70" x2="600" y1="97.5" y2="97.5" stroke-dasharray="3 4"/><line x1="70" x2="600" y1="30" y2="30" stroke-dasharray="3 4"/></g>
+<g fill="var(--mute)" text-anchor="middle"><text x="70" y="318">0</text><text x="202.5" y="318">200</text><text x="335" y="318">400</text><text x="467.5" y="318">600</text><text x="600" y="318">800</text><text x="335" y="346">血漿葡萄糖（mg/dL），GFR 125 mL/min</text></g>
+<g fill="var(--mute)" text-anchor="end"><text x="62" y="304">0</text><text x="62" y="236">250</text><text x="62" y="169">500</text><text x="62" y="101">750</text><text x="62" y="34">1000</text></g><text x="20" y="14" fill="var(--mute)">mg/min</text>
+<path d="M70 300L600 30" fill="none" stroke="var(--ink)" stroke-width="2"/>
+<path d="M70 300L268.75 198.75H600" fill="none" stroke="var(--pri)" stroke-width="1.5" stroke-dasharray="6 5"/>
+<path d="M268.75 300L600 131.25" fill="none" stroke="var(--acc)" stroke-width="1.5" stroke-dasharray="6 5"/>
+<path d="M70 300L202.5 232.5Q262 206 335 198.75H600" fill="none" stroke="var(--pri)" stroke-width="3"/>
+<path d="M70 300H202.5Q270 296 335 266.25L600 131.25" fill="none" stroke="var(--acc)" stroke-width="3"/>
+<g font-weight="700"><text x="380" y="90" fill="var(--ink)">過濾量</text><text x="300" y="224" fill="var(--pri)">再吸收量</text><text x="596" y="190" text-anchor="end" fill="var(--pri)">Tm ≈ 375</text><text x="505" y="250" fill="var(--acc)">尿糖排泄量</text></g>
+<text x="190" y="268" fill="var(--acc)">splay</text><text x="202.5" y="290" text-anchor="middle" fill="var(--mute)">腎閾值≈200</text>
+<text x="90" y="40" fill="var(--mute)">實線＝實測；虛線＝理論（無 splay）</text>
+</svg>
+<figcaption>依課堂數值自繪（男性 Tm 約 375 mg/min）。</figcaption>
+</figure>
+<div>
+<div class="f">Filtered load = GFR × P<sub>glucose</sub></div>
+<ul><li>GFR 125 mL/min、血糖 80 mg/dL → 100 mg/min，全收回。</li><li>血糖 300 → 375 mg/min，達上限。</li><li><b>Tm<sub>G</sub></b>：男約 375、女約 300 mg/min。</li><li><b>Splay</b>：實測曲線在轉折處圓滑，血糖約 <b>200</b> 就開始有尿糖——因為<b>每個 nephron 回收能力不同</b>，弱的先飽和。</li></ul>
+<p class="note"><b>考點：</b>腎閾值（約 200）低於 Tm 對應的血糖（約 300）就是因為 splay。孕婦 GFR↑，可能輕微尿糖。</p>
+</div></div>
+</div>
+<div class="blk mk" data-mk="s8-b" data-title="SGLT2 vs SGLT1">
+<h3>2. SGLT2 vs SGLT1 ★★</h3>
+<div class="scroll"><table class="stack"><thead><tr><th></th><th>SGLT2</th><th>SGLT1</th></tr></thead><tbody>
+<tr><td>位置</td><td><b>PT 前段</b>（S1/S2）</td><td>PT 後段（S3）；小腸</td></tr><tr><td>容量</td><td><b>高</b>，約 90%</td><td>低，約 10%</td></tr><tr><td>親和力</td><td>低</td><td><b>高</b></td></tr><tr><td>Na⁺:葡萄糖</td><td>1:1</td><td>2:1</td></tr><tr><td>出口</td><td>GLUT2</td><td>GLUT1</td></tr><tr><td>抑制劑</td><td>降血糖、保心保腎</td><td>會腹瀉</td></tr></tbody></table></div>
+<p>次級主動運輸：能量來自基底側 Na⁺/K⁺-ATPase 的鈉梯度。整理：<b>SGLT2 位於前段，高容量、低親和力，回收大部分葡萄糖；SGLT1 位於後段，低容量、高親和力，回收剩餘葡萄糖。</b></p>
+</div>
+<div class="blk mk" data-mk="s8-c" data-title="Hyperfiltration 與 SGLT2 抑制劑">
+<h3>3. 高血糖 → hyperfiltration；SGLT2 抑制劑 ★★</h3>
+<div class="two"><div>
+<ol><li>血糖高 → SGLT 表現與葡萄糖回收增加，<b>Na⁺ 回收也隨之增加</b>（hyper-reabsorption）。</li><li>到緻密斑的 NaCl 變少 → TGF 使入球小動脈擴張、RAS 使出球小動脈收縮。</li><li>腎絲球內壓↑ → <b>GFR↑（hyperfiltration）</b>，長期有害。</li></ol>
+<p>高蛋白飲食同理（胺基酸也靠鈉共轉運）。第一型糖尿病：前約 5 年 GFR 偏高 → 再約 5 年「回到正常」且出現尿蛋白 → 最後 GFR 下降到第 5 期。治療：<b>ACEI/ARB</b> 放鬆出球小動脈。</p>
+</div><div>
+<p><b>SGLT2 抑制劑</b>：糖從尿排出 → 降血糖、體重下降；副作用<b>泌尿道與生殖器黴菌感染</b>。保腎：PT 少吸 Na⁺ → 緻密斑 NaCl 恢復 → 入球收縮回來 → 腎絲球內壓↓。對心衰竭與 CKD 有保護，非糖尿病者也有效。</p>
+</div></div>
+</div>
+<div class="quiz" data-sec="s8"></div>
+</section>
+
+<section class="sec" id="s9" data-t="酸鹼平衡">
+<h2>九、酸鹼平衡：腎臟怎麼排酸、造鹼</h2>
+<p class="lead">身體產酸多於鹼，正常尿是酸的（最低 pH 約 4.5）。腎臟三任務：<b>收回過濾的 HCO₃⁻、製造新的 HCO₃⁻、讓 H⁺ 搭緩衝物排出</b>。</p>
+<div class="blk mk" data-mk="s9-a" data-title="防線與緩衝">
+<h3>1. 三道防線與緩衝</h3>
+<div class="two"><div class="scroll"><table><thead><tr><th>防線</th><th>速度</th><th>重點</th></tr></thead><tbody><tr><td>緩衝</td><td>秒</td><td>細胞外最重要 HCO₃⁻/CO₂</td></tr><tr><td>肺</td><td>分鐘</td><td>排 CO₂（揮發酸）</td></tr><tr><td>腎</td><td>小時到天</td><td>排非揮發酸、造 HCO₃⁻</td></tr></tbody></table></div>
+<div><p class="note"><b>考點：</b>HCO₃⁻（pK 6.1）比磷酸鹽（pK 6.8）重要，因為<b>濃度高</b>（24 vs 1.5 mEq/L）且是<b>開放系統</b>（肺調 CO₂、腎調 HCO₃⁻）。但在集尿管內磷酸鹽被濃縮、HCO₃⁻ 已收光，磷酸鹽成了尿中重要緩衝。</p>
+<p>嘔吐吐掉 HCl → 鹼中毒；腹瀉流失 HCO₃⁻ → 酸中毒。</p></div></div>
+</div>
+<div class="blk mk" data-mk="s9-b" data-title="PT 回收 HCO3 與產氨">
+<h3>2. 近曲小管：回收 HCO₃⁻ 與產氨造鹼 ★★</h3>
+<div class="two">
+<figure class="fig">
+<svg viewBox="0 0 640 290" role="img" aria-label="近曲小管回收碳酸氫根" font-size="13">
+<rect x="160" y="40" width="300" height="210" rx="18" fill="var(--pri2)" stroke="var(--pri)" stroke-width="2"/>
+<text x="70" y="30" text-anchor="middle" fill="var(--mute)">血液側</text><text x="550" y="30" text-anchor="middle" fill="var(--mute)">管腔</text><text x="310" y="30" text-anchor="middle" font-weight="700" fill="var(--ink)">近曲小管細胞</text>
+<defs><marker id="ar4" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="var(--ink)"/></marker></defs>
+<rect x="452" y="80" width="16" height="30" rx="4" fill="var(--acc)"/><text x="440" y="74" text-anchor="end" font-weight="700" fill="var(--acc)">NHE3</text>
+<path d="M474 88H600" stroke="var(--ink)" stroke-width="1.6" marker-end="url(#ar4)"/><text x="610" y="92" fill="var(--ink)">H⁺</text>
+<path d="M600 104H474" stroke="var(--ink)" stroke-width="1.6" marker-end="url(#ar4)"/><text x="610" y="112" fill="var(--ink)">Na⁺</text>
+<g fill="var(--ink)"><text x="490" y="150">H⁺ + HCO₃⁻（過濾）</text><text x="490" y="170">→ H₂CO₃ →（CA）</text><text x="490" y="190">→ CO₂ + H₂O</text></g>
+<path d="M480 214H330" stroke="var(--pri)" stroke-width="2" marker-end="url(#ar4)"/><text x="410" y="234" text-anchor="middle" fill="var(--pri)" font-weight="700">CO₂ 擴散入胞</text>
+<g fill="var(--ink)" text-anchor="middle"><text x="250" y="150">CO₂ + H₂O</text><text x="250" y="170">→（CA）→</text><text x="250" y="190">H⁺ + HCO₃⁻</text></g>
+<rect x="152" y="160" width="16" height="30" rx="4" fill="var(--pri)"/><path d="M146 175H30" stroke="var(--pri)" stroke-width="2.2" marker-end="url(#ar4)"/><text x="80" y="166" text-anchor="middle" fill="var(--pri)" font-weight="700">HCO₃⁻＋Na⁺</text>
+<text x="310" y="276" text-anchor="middle" fill="var(--mute)">每送出 1 個 H⁺，血中就回來 1 個 HCO₃⁻（間接回收，非淨排酸）</text>
+</svg>
+<figcaption>自繪示意圖。延伸閱讀：<a href="https://openstax.org/books/anatomy-and-physiology/pages/26-chapter-review">OpenStax A&amp;P Ch.26（含 26.4 Acid-Base Balance）</a></figcaption>
+</figure>
+<div>
+<ul><li>每天過濾約 4000 mmol HCO₃⁻（24×180），<b>全部收回</b>，80% 在 PT；NHE3 約 2/3、H⁺-ATPase 約 1/3。</li><li class="k">Acetazolamide（CA 抑制劑）：青光眼、預防高山症；鹼尿＋輕微代謝性酸中毒（Bohr effect 讓氧更易釋出）。</li><li><b>1 glutamine → 2 NH₄⁺ ＋ 2 HCO₃⁻</b>；每排出 1 個 NH₄⁺，血中多 1 個新 HCO₃⁻。</li><li>促進產氨：<b>酸中毒、低血鉀</b>、aldosterone。</li></ul>
+<p class="clin"><b>臨床：</b>肝硬化病人用 lactulose 腹瀉過度 → 酸中毒＋低血鉀 → 腎臟產氨↑ → 血氨↑ → 肝性腦病變；肝病病人要盯血鉀。</p>
+</div></div>
+</div>
+<div class="blk mk" data-mk="s9-c" data-title="遠端酸化、NAE">
+<h3>3. NH₄⁺ 旅程、集尿管排 H⁺、NAE ★★</h3>
+<div class="two"><div>
+<ol><li>PT 做出 NH₄⁺ 分泌到管腔。</li><li>TAL：NH₄⁺ <b>取代 K⁺</b> 搭 NKCC2 回到髓質間質。</li><li>NH₃ 擴散到集尿管，在 pH 4.5 的管腔與 H⁺ 結合成 NH₄⁺，帶電後無法擴散回去，隨尿排出（<b>diffusion trapping</b>）。</li></ol>
+<p>A 型間細胞：H⁺-ATPase（aldosterone 刺激）排 H⁺，搭 HPO₄²⁻（可滴定酸）或 NH₃；HCO₃⁻ 經 <b>AE1（Cl⁻/HCO₃⁻）</b>回血。Aldosterone 過多（primary aldosteronism、Bartter、Gitelman、脫水）常伴代謝性鹼中毒。</p>
+</div><div>
+<div class="f">NAE = U<sub>NH₄⁺</sub>V + U<sub>TA</sub>V − U<sub>HCO₃⁻</sub>V</div>
+<p>正常：NH₄⁺ 約 60%、可滴定酸約 40%（磷酸鹽佔一半）、HCO₃⁻ 約 0。<b>酸中毒時增加最多的是 NH₄⁺</b>（可大量上調）；可滴定酸受磷酸鹽限制，最多約增 50%。</p>
+<p>增加 H⁺ 分泌：Pco₂↑（COPD）、代謝性酸中毒（酮酸、水楊酸）、細胞外液↓（contraction alkalosis）、aldosterone↑、低血鉀。</p></div></div>
+</div>
+<div class="blk mk" data-mk="s9-d" data-title="代償與 RTA">
+<h3>4. 代償與腎小管性酸中毒（RTA） ★★</h3>
+<p>呼吸出問題 → 腎臟代償（慢，數天）；代謝出問題 → 呼吸代償（快）。<b>代償不會讓 pH 完全回正</b>。COPD 的 CO₂ 太高可致 CO₂ narcosis。</p>
+<div class="scroll"><table class="stack"><thead><tr><th></th><th>Type 1（遠端）</th><th>Type 2（近端）</th><th>Type 4</th></tr></thead><tbody>
+<tr><td>問題</td><td>H⁺-ATPase，<b>排不出 H⁺</b></td><td><b>收不回 HCO₃⁻</b></td><td>Aldosterone 不足或抗性</td></tr>
+<tr><td>血鉀</td><td><b>低</b></td><td><b>低</b></td><td><b>高</b>（老師強調）</td></tr>
+<tr><td>尿 pH</td><td>總是 &gt; 5.5</td><td>穩定後可 &lt; 5.5</td><td>可 &lt; 5.5</td></tr>
+<tr><td>原因</td><td>遺傳、自體免疫、<b>吸強力膠（toluene）</b></td><td><b>Acetazolamide</b>、Fanconi</td><td>糖尿病腎病、保鉀利尿劑、ACEI/ARB</td></tr></tbody></table></div>
+<p>Type 3 已不使用。最常見其實是腎功能退化，通常不是單一型。</p>
+</div>
+<div class="quiz" data-sec="s9"></div>
+</section>
+
+<section class="sec" id="s10" data-t="腎臟臨床">
+<h2>十、腎臟臨床：EPO、腎衰竭、透析、pressure natriuresis</h2>
+<div class="blk mk" data-mk="s10-a" data-title="EPO 與腎性貧血">
+<h3>1. EPO 與腎性貧血 ★</h3>
+<ul><li>成人 EPO 由<b>腎小管間的 pericyte／fibroblast</b> 製造（胎兒為肝）。缺氧 → <b>HIF</b> 結合 HRE → EPO↑。</li><li><b>CKD 貧血主因是 EPO 不足</b>：細胞轉為 myofibroblast，EPO 基因 HRE 被甲基化，TGF-β1 也壓低 HIF2α。</li><li>治療：EPO 注射；口服 <b>HIF-PH 抑制劑</b>（需留意 HIF 活化與腫瘤的疑慮）。</li></ul>
+</div>
+<div class="blk mk" data-mk="s10-b" data-title="腎功能檢驗與 creatinine">
+<h3>2. 腎功能檢驗：為什麼 creatinine 早期看不出來 ★★</h3>
+<div class="two"><div class="scroll"><table><thead><tr><th>檢驗</th><th>重點</th></tr></thead><tbody>
+<tr><td>BUN</td><td>正常 7–25 mg/dL。↑：腎功能差、高蛋白、脫水、心衰竭、<b>上消化道出血</b>、發燒、肌肉破壞。↓：肝功能差、低蛋白、OTC 缺乏（氨高 BUN 低）</td></tr>
+<tr><td>Creatinine</td><td>肌肉 creatine 代謝，產量穩定</td></tr><tr><td>尿量</td><td>正常 500–3000 mL/天</td></tr></tbody></table></div>
+<div><ul><li>GFR 剛下降時，腎小管<b>代償性增加 creatinine 分泌</b> → 血清 creatinine 幾乎不變。</li><li>等它明顯上升，GFR 通常已<b>掉一半以上</b>。</li><li>所以用 <b>eGFR</b>（MDRD 研究，creatinine＋年齡、性別）分期；eGFR &lt; 15 為第 5 期，考慮透析或移植。</li></ul>
+<p class="note"><b>考點：</b>上消化道出血 BUN↑：脫水＋腸道血液蛋白被消化代謝成尿素。</p></div></div>
+</div>
+<div class="blk mk" data-mk="s10-c" data-title="透析與 pressure natriuresis">
+<h3>3. 透析與 pressure natriuresis ★</h3>
+<div class="two"><div>
+<p><b>血液透析</b>：中空纖維內走血、外走透析液（逆流），靠<b>擴散</b>與<b>超過濾</b>移除尿素、creatinine 與水；透析液加高濃度 HCO₃⁻ 補償酸中毒。<b>腹膜透析</b>以腹膜為半透膜。台大 1967 年台灣首例規則血液透析，隔年亞洲首例活體親屬腎移植；2024 年 MGH 首例基改豬腎移植。</p>
+</div><div class="scroll"><table><thead><tr><th>族群</th><th>壓力—排鈉曲線</th><th>意義</th></tr></thead><tbody>
+<tr><td>正常</td><td>很陡</td><td>血壓微升即大量排鈉</td></tr><tr><td>鹽阻抗型高血壓</td><td>斜率同正常、右移</td><td>基線高，多吃鹽不再明顯升壓</td></tr><tr><td><b>鹽敏感型</b>（CKD）</td><td><b>斜率變平</b></td><td>鹽攝取稍增即血壓明顯上升：RAAS 抑制不了、NO 與前列腺素不足</td></tr></tbody></table></div></div>
+<p class="clin">考試形式（老師說明）：多選、題幹長、偏臨床情境，倒扣至零分、每題獨立。</p>
+</div>
+<div class="quiz" data-sec="s10"></div>
+</section>
+
+<section class="sec" id="s11" data-t="必背數字與推理表">
+<h2>十一、考前總整理</h2>
+<div class="blk mk" data-mk="s11-a" data-title="必背數字">
+<h3>1. 必背數字</h3>
+<div class="scroll"><table><tbody>
+<tr><th>血漿滲透壓</th><td>285–300（≈2×Na⁺）</td><th>尿滲透壓範圍</th><td>30–50 至 1200–1400</td></tr>
+<tr><th>每日溶質</th><td>約 700 mOsm（最少尿量 500 mL）</td><th>寡尿／無尿</th><td>&lt;500／&lt;100 mL/天</td></tr>
+<tr><th>水回收</th><td>PT 65%、Henle 15%、ADH 約 16%</td><th>鈣回收</th><td>PT 50–60%、TAL 20–25%、DCT 調控</td></tr>
+<tr><th>鎂</th><td>TAL 約 65%</td><th>磷</th><td>PT 80%；TRP 約 90%</td></tr>
+<tr><th>葡萄糖 Tm</th><td>男 375、女 300 mg/min；閾值約 200</td><th>SGLT2／1</th><td>90%／10%</td></tr>
+<tr><th>HCO₃⁻ 過濾</th><td>約 4000 mmol/天</td><th>NAE</th><td>NH₄⁺ 60%、TA 40%</td></tr>
+<tr><th>TTKG</th><td>6–12；尿 Na⁺&gt;25、Osm<sub>U</sub>&gt;Osm<sub>S</sub></td><th>尿最低 pH</th><td>約 4.5</td></tr>
+</tbody></table></div>
+</div>
+<div class="blk mk" data-mk="s11-b" data-title="藥物疾病推理表">
+<h3>2. 「藥物或疾病 → 結果」推理表 ★★</h3>
+<div class="scroll"><table class="stack"><thead><tr><th>情境</th><th>作用點</th><th>會發生什麼</th></tr></thead><tbody>
+<tr><td>Furosemide／Bartter</td><td>TAL NKCC2</td><td>不能濃縮也不能最大稀釋、低血鉀、鹼中毒、尿鈣尿鎂↑</td></tr>
+<tr><td>Thiazide／Gitelman</td><td>DCT NCC</td><td>低血鉀、鹼中毒、<b>低尿鈣</b>、低血鎂</td></tr>
+<tr><td>Amiloride／spironolactone</td><td>ENaC／aldosterone</td><td>保鉀、可能高血鉀與酸中毒</td></tr>
+<tr><td>Acetazolamide</td><td>PT 碳酸酐酶</td><td>鹼尿、代謝性酸中毒、低血鉀</td></tr>
+<tr><td>SGLT2 抑制劑</td><td>PT SGLT2</td><td>尿糖、降糖、減重、泌尿道感染、腎絲球內壓↓</td></tr>
+<tr><td>鋰鹽</td><td>集尿管 cAMP/AQP2</td><td>腎源性尿崩症</td></tr>
+<tr><td>抗 EGFR 標靶藥</td><td>DCT TRPM6</td><td>低血鎂</td></tr>
+<tr><td>Primary aldosteronism</td><td>主細胞、間細胞</td><td>高血壓、低血鉀、鹼中毒、TTKG 高、renin 低</td></tr>
+<tr><td>嘔吐</td><td>胃酸流失＋脫水</td><td>代謝性鹼中毒、低血鉀（腎經 aldosterone 排鉀）</td></tr>
+<tr><td>腹瀉</td><td>腸道 HCO₃⁻、K⁺ 流失</td><td>代謝性酸中毒、低血鉀、TTKG 低</td></tr>
+<tr><td>SIADH／尿崩症</td><td>ADH 過多／不足</td><td>低血鈉濃尿／大量稀尿高血鈉傾向</td></tr>
+<tr><td>CKD</td><td>腎質量↓</td><td>EPO 不足貧血、klotho↓、FGF23↑、PTH↑、晚期高血磷、鹽敏感高血壓</td></tr></tbody></table></div>
+</div>
+<div class="quiz" data-sec="s11"></div>
+</section>
+</main>
+</div>
+
+<div class="pop" id="pop" role="dialog" aria-label="標記">
+  <div class="tg"><button data-t="1" style="background:#ffe25a;color:#3a2f00">重點</button><button data-t="2" style="background:var(--acc);color:#fff">不懂</button><button data-t="3" style="background:#3f7fd6;color:#fff">再複習</button></div>
+  <textarea id="popNote" placeholder="筆記（可留空）"></textarea>
+  <div class="row"><button class="btn" id="popSave">儲存</button><button class="btn o" id="popDel">移除標記</button><button class="btn o" id="popX">取消</button></div>
+</div>
+<aside class="drawer" id="drawer" aria-label="我的標記">
+  <header><h2>我的標記</h2><button class="tb" id="drX" aria-label="關閉">關閉</button></header>
+  <div class="flt" id="flt"><button data-f="0" aria-pressed="true">全部</button><button data-f="1" aria-pressed="false">重點</button><button data-f="2" aria-pressed="false">不懂</button><button data-f="3" aria-pressed="false">再複習</button><button data-f="q" aria-pressed="false">只看題目</button></div>
+  <div class="mlist" id="mlist"></div>
+  <div class="sync" id="sync">標記存在這台裝置的瀏覽器。</div>
+  <div class="row" style="padding:0 16px 16px"><button class="btn o" id="resetQ">清除所有作答紀錄</button></div>
+</aside>
+
+<div class="lb" id="lb" role="dialog" aria-label="放大檢視"><img id="lbImg" alt=""><p id="lbCap"></p><div class="ctl"><button id="lbPrev">← 上一張</button><button id="lbX">關閉</button><button id="lbNext">下一張 →</button></div></div>
+<script src="data/questions.js"></script>
+<script src="data/figures.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
