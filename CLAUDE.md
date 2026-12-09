@@ -43,7 +43,7 @@
 
 ## 共筆圖（data/figures.js）
 
-`{"blk": "s5-a", "file": "assets/img/s5-a-1.jpg", "cap": "說明", "src": "原 docx 檔名"}`。`blk` 對應 `.blk` 的 `data-mk`，圖會出現在該區塊底部的圖庫。新增圖：放進 `assets/img/`（寬度 ≤ 1400px，jpg），再加一筆。
+`{"blk": "s5-a", "file": "assets/img/s5-a-1.jpg", "cap": "說明", "src": "原 docx 檔名", "at": "段落開頭文字"}`。`blk` 對應 `.blk` 的 `data-mk`；`at` 是該區塊內某個段落（`p`、`.f`、表格、清單或 `figure.fig`）去掉空白後的開頭文字（在區塊內唯一），圖會放在那段文字正下方。沒有 `at` 或找不到該段時，圖退回區塊底部的「本節其他共筆圖」。改段落開頭文字時要一併更新 `at`。新增圖：放進 `assets/img/`（寬度 ≤ 1400px，jpg），再加一筆。
 
 ## 不可破壞的規則
 

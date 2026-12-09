@@ -187,3 +187,7 @@ mark.hl{color:inherit;padding:.05em 0;border-radius:2px;cursor:pointer;-webkit-b
 :root[data-theme=dark] :is(main img:not(.gal img),.gal button){filter:brightness(.78) contrast(.95)}
 @media (prefers-color-scheme:dark){:root:not([data-theme=light]) .lb img{filter:brightness(.9)}}
 :root[data-theme=dark] .lb img{filter:brightness(.9)}
+
+/* 共筆圖放在對應文字下方 */
+.gal.inl{margin:calc(var(--u)*.25) 0 calc(var(--u)*1.25);padding-top:0;border-top:0}
+.gal.inl .gal-h{margin-bottom:calc(var(--u)*.5)}

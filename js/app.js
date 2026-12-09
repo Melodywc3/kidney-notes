@@ -299,11 +299,23 @@ async function pushDb(k,val){if(!dbApi)return;try{const d=dbApi.col.doc(k);if(va
 /* ---------- 共筆圖庫 ---------- */
 const FIGS=window.FIGURES||[];let lbI=0;
 function renderGal(){
-  const by={};FIGS.forEach((f,i)=>{(by[f.blk]=by[f.blk]||[]).push(i)});
-  Object.keys(by).forEach(k=>{
-    const blk=document.querySelector(`.blk[data-mk="${k}"]`);if(!blk)return;
+  const nz=s=>s.replace(/\s+/g,''),fig=i=>`<figure><button data-fi="${i}" aria-label="放大：${esc(FIGS[i].cap)}"><img loading="lazy" src="${esc(FIGS[i].file)}" alt="${esc(FIGS[i].cap)}"></button><figcaption>${esc(FIGS[i].cap)}</figcaption></figure>`;
+  const inl=new Map(),rest={};
+  FIGS.forEach((f,i)=>{
+    const blk=document.querySelector(`.blk[data-mk="${f.blk}"]`);if(!blk)return;
+    let el=null;
+    if(f.at)el=[...blk.querySelectorAll('p,.f,table,dl,ul,ol,figure.fig')].find(x=>!x.parentElement.closest('figure.fig,table,dl,ul,ol,.gal,.quiz')&&nz(x.textContent).startsWith(f.at));
+    if(el){if(!inl.has(el))inl.set(el,[]);inl.get(el).push(i)}else(rest[f.blk]=rest[f.blk]||[]).push(i);
+  });
+  inl.forEach((ids,el)=>{
+    const g=document.createElement('div');g.className='gal inl';
+    g.innerHTML=`<div class="gal-h">共筆圖・點圖放大</div><div class="gal-g">`+ids.map(fig).join('')+'</div>';
+    const t=el.parentElement.classList.contains('scroll')?el.parentElement:el;t.after(g);
+  });
+  Object.keys(rest).forEach(k=>{
+    const blk=document.querySelector(`.blk[data-mk="${k}"]`);
     const g=document.createElement('div');g.className='gal';
-    g.innerHTML=`<div class="gal-h">圖（${by[k].length}）・點圖放大</div><div class="gal-g">`+by[k].map(i=>`<figure><button data-fi="${i}" aria-label="放大：${esc(FIGS[i].cap)}"><img loading="lazy" src="${esc(FIGS[i].file)}" alt="${esc(FIGS[i].cap)}"></button><figcaption>${esc(FIGS[i].cap)}</figcaption></figure>`).join('')+'</div>';
+    g.innerHTML=`<div class="gal-h">本節其他共筆圖（${rest[k].length}）・點圖放大</div><div class="gal-g">`+rest[k].map(fig).join('')+'</div>';
     blk.append(g);
   });
 }
