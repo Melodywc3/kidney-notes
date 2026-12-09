@@ -1,4 +1,4 @@
-/* 腎元溶質處理互動模型（第十二章 #s12）。顏色用 css/style.css 的 .simx 變數，亮暗主題自動切換。 */
+/* 腎元溶質處理互動模型（第十六章 #s12）。顏色用 css/style.css 的 .simx 變數，亮暗主題自動切換。 */
 {
 const $=id=>document.getElementById(id),NS='http://www.w3.org/2000/svg';
 if($('neph')){
