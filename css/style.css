@@ -4,7 +4,7 @@
    COLOUR and TYPE: 暖白紙＋墨色＋深青（水與腎）＋磚紅（考點），奶油黃標記；Noto Sans TC
    LAYOUT: 編輯式開放版面。不用卡片框：區塊以分隔線、留白與字級分層；區塊內圖在上、表在下，滿版不留側邊空白；檢核站在寬螢幕排成兩欄。
    基線：內文行高 1.75rem，垂直間距用 .875rem 的倍數。左側目錄可收合，開關在頁首。 */
-:root{color-scheme:light dark;--bg:light-dark(#efe6dd,#1a1718);--paper:light-dark(#fbf8f4,#231f20);--ink:light-dark(#231f20,#efe6dd);--mute:light-dark(#6b625d,#b3a89f);--line:light-dark(#d6cabd,#3a3335);--pri:light-dark(#2a7178,#7ebdc2);--pri2:light-dark(#ddecec,#1d3335);--acc:light-dark(#bb4430,#e8806b);--acc2:light-dark(#f7e0d8,#3b221d);--ok:light-dark(#1f6e47,#7fd19a);--bad:light-dark(#bb4430,#e8806b);--m1:light-dark(#f3dfa2,#4f4320);--m2:light-dark(#f4cfc5,#55261f);--m3:light-dark(#cfe5e7,#1f3d40);--hl:#f3dfa2;--hlB:#d6b85c;--hlInk:#231f20;--blu:light-dark(#3d6a9e,#8fb0dc);--gold:light-dark(#c9a227,#e3c46a);--onc:light-dark(#fff,#231f20);--fs:21px;--u:1rem;--hang:12rem}
+:root{color-scheme:light dark;--bg:light-dark(#efe6dd,#211e1d);--paper:light-dark(#fbf8f4,#292524);--ink:light-dark(#231f20,#cfc6bc);--mute:light-dark(#6b625d,#9a9088);--line:light-dark(#d6cabd,#3f3836);--pri:light-dark(#2a7178,#6fa2a6);--pri2:light-dark(#ddecec,#1d3335);--acc:light-dark(#bb4430,#c97a69);--acc2:light-dark(#f7e0d8,#3b221d);--ok:light-dark(#1f6e47,#76b18a);--bad:light-dark(#bb4430,#c97a69);--m1:light-dark(#f3dfa2,#4f4320);--m2:light-dark(#f4cfc5,#55261f);--m3:light-dark(#cfe5e7,#1f3d40);--hl:light-dark(#f3dfa2,#bba765);--hlB:#d6b85c;--hlInk:#231f20;--blu:light-dark(#3d6a9e,#7f9bc0);--gold:light-dark(#c9a227,#bfa35a);--onc:light-dark(#fff,#1e1b1a);--fs:21px;--u:1rem;--hang:12rem}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:84px;font-size:var(--fs)}
@@ -126,7 +126,7 @@ select.in{width:auto;max-width:100%}
 .lb .ctl button{min-height:44px;min-width:44px;padding:0 16px;border-radius:3px;border:1px solid #fff6;background:transparent;color:#fff;font-weight:600}
 
 /* 腎元溶質處理互動模型（s12，js/sim.js） */
-.simx{--c-na:light-dark(#e0661b,#ff8a4c);--c-cl:light-dark(#2456c4,#7aa2ff);--c-k:light-dark(#2e8b3e,#6fd38a);--c-hco3:light-dark(#129ca8,#4fd3de);--c-glu:light-dark(#7a4a12,#d9a066);--c-aa:light-dark(#7d3c98,#c58ae0);--c-in:light-dark(#9b1b30,#ff7088);--tube:light-dark(#f3dfa2,#3d3521);--tubeS:light-dark(#c9a227,#a88a2a);--cap:light-dark(#e8b8ab,#6b3a30);--capS:light-dark(#bb4430,#e8806b);--sh1:light-dark(#1e3a5f,#9cc4ec);--sh2:light-dark(#3f6e99,#6f9fd0);--sh3:light-dark(#7fa3c4,#477aa8);--sh4:light-dark(#b9cde0,#2d4f70)}
+.simx{--c-na:light-dark(#e0661b,#d68a5e);--c-cl:light-dark(#2456c4,#8199cf);--c-k:light-dark(#2e8b3e,#73ae84);--c-hco3:light-dark(#129ca8,#5fadb4);--c-glu:light-dark(#7a4a12,#d9a066);--c-aa:light-dark(#7d3c98,#ad8ac0);--c-in:light-dark(#9b1b30,#cf7d8a);--tube:light-dark(#f3dfa2,#3d3521);--tubeS:light-dark(#c9a227,#a88a2a);--cap:light-dark(#e8b8ab,#6b3a30);--capS:light-dark(#bb4430,#e8806b);--sh1:light-dark(#1e3a5f,#93aecb);--sh2:light-dark(#3f6e99,#6f9fd0);--sh3:light-dark(#7fa3c4,#477aa8);--sh4:light-dark(#b9cde0,#2d4f70)}
 .simx mark{background:var(--m1);color:inherit;padding:0 2px}
 .simx .muted{color:var(--mute);font-size:.875rem}
 .simx .f{white-space:normal;font-family:inherit;font-size:.875rem;padding-inline-start:0}
@@ -181,3 +181,9 @@ mark.hl{color:inherit;padding:.05em 0;border-radius:2px;cursor:pointer;-webkit-b
 .toast{position:fixed;z-index:45;left:50%;bottom:20px;transform:translate(-50%,140%);display:flex;align-items:center;gap:10px;max-width:min(640px,94vw);padding:10px 12px 10px 16px;background:var(--paper);border:1px solid var(--ink);font-size:.875rem;transition:transform .25s}
 .toast.show{transform:translate(-50%,0)}.toast .m{flex:1}
 @media print{mark.hl{background:none;text-decoration:underline}.hlbar,.toast{display:none!important}}
+
+/* 暗色模式降低刺眼：圖片調暗 */
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) :is(main img:not(.gal img),.gal button){filter:brightness(.78) contrast(.95)}}
+:root[data-theme=dark] :is(main img:not(.gal img),.gal button){filter:brightness(.78) contrast(.95)}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .lb img{filter:brightness(.9)}}
+:root[data-theme=dark] .lb img{filter:brightness(.9)}
