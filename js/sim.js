@@ -116,7 +116,7 @@ const upd=()=>{
   if(!cN){const sv=p;p={...NORMAL};cN=calc();p=sv;}
   c=calc();build();
   const s=SOL.find(x=>x.k===focus),r=c.sol[focus],rN=cN.sol[focus],H=(v,n,t)=>hv(v,n,focus,t),u=s.u,cu=u+'/L',mu=u+'/min',pc=v=>r.F0>0?f(v/r.F0*100,v/r.F0<.1?1:0)+'%':'—';
-  $('arrows').style.stroke=s.col;
+  $('arrows').style.stroke=s.col;$('ahP').style.fill=s.col;
   SK.forEach((k,j)=>{const R0=r.seg[k].R,R=R0>1e-9||rN.seg[k].R>1e-9?Math.max(R0,2e-9):0;txt('al1_'+k,R>1e-9?`${k.toUpperCase()} ${pc(R)}`:'');hl('al2_'+k,R>1e-9?s.tr[j].replace(/^再吸收：/,'').split(/[、；（ ]/)[0]+' · ':'',R>1e-9?`${fm(R)} ${mu}`:'',lvl(R,rN.seg[k].R,focus));
     $('ar_'+k).setAttribute('opacity',R0>1e-9?1:.12);});
   const X=r.seg.cd.X;$('ar_sec').setAttribute('opacity',X>0?1:0);
