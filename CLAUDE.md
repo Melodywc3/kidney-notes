@@ -43,7 +43,7 @@
 
 ## 共筆圖（data/figures.js）
 
-`{"blk": "s5-a", "file": "assets/img/s5-a-1.jpg", "cap": "說明", "src": "原 docx 檔名", "at": "段落開頭文字"}`。`blk` 對應 `.blk` 的 `data-mk`；`at` 是該區塊內某個段落（`p`、`.f`、表格、清單或 `figure.fig`）去掉空白後的開頭文字（在區塊內唯一），圖會放在那段文字正下方。沒有 `at` 或找不到該段時，圖退回區塊底部的「本節其他共筆圖」。改段落開頭文字時要一併更新 `at`。新增圖：放進 `assets/img/`（寬度 ≤ 1400px，jpg），再加一筆。
+`{"blk": "s5-a", "file": "assets/img/s5-a-1.jpg", "cap": "說明", "src": "原 docx 檔名", "at": "段落開頭文字"}`。`blk` 對應 `.blk` 的 `data-mk`；`at` 是該區塊內某個段落（`p`、`.f`、表格、清單或 `figure.fig`）去掉空白後的開頭文字（在區塊內唯一），圖會放在那段文字正下方。圖說引用期刊文獻時加 `"cite": "圖說中的引用文字", "doi": "10.xxxx/..."`，畫面會把那段文字變成 DOI 連結。沒有 `at` 或找不到該段時，圖退回區塊底部的「本節其他共筆圖」。改段落開頭文字時要一併更新 `at`。新增圖：放進 `assets/img/`（寬度 ≤ 1400px，jpg），再加一筆。
 
 ## 不可破壞的規則
 
@@ -52,6 +52,10 @@
 - localStorage 存取一律包 try/catch（`LS` 物件已處理）。
 - 動態插入的文字一律經過 `esc()` 或 `textContent`。
 - `js/app.js` 末尾的 `claude.use('db')` 區段只在 Claude artifact 環境生效（跨裝置同步標記），其他環境會自動略過，不要刪。
+
+## 文獻引用
+
+內文或圖說引用期刊論文時，引用文字要連到 `https://doi.org/<DOI>`（`target="_blank" rel="noopener"`）。DOI 要用 Crossref（`https://api.crossref.org/works/<DOI>`）核對標題、期刊與年份。教科書（Guyton、Ganong、Brenner）沒有 DOI，不用加。
 
 ## 文字風格
 

@@ -298,8 +298,9 @@ async function pushDb(k,val){if(!dbApi)return;try{const d=dbApi.col.doc(k);if(va
 
 /* ---------- 共筆圖庫 ---------- */
 const FIGS=window.FIGURES||[];let lbI=0;
+function capHTML(f){const c=esc(f.cap);if(!f.doi||!f.cite)return c;const k=esc(f.cite),l=`<a href="https://doi.org/${esc(f.doi)}" target="_blank" rel="noopener">${k}</a>`;return c.includes(k)?c.replace(k,l):c+`（${l}）`}
 function renderGal(){
-  const nz=s=>s.replace(/\s+/g,''),fig=i=>`<figure><button data-fi="${i}" aria-label="放大：${esc(FIGS[i].cap)}"><img loading="lazy" src="${esc(FIGS[i].file)}" alt="${esc(FIGS[i].cap)}"></button><figcaption>${esc(FIGS[i].cap)}</figcaption></figure>`;
+  const nz=s=>s.replace(/\s+/g,''),fig=i=>`<figure><button data-fi="${i}" aria-label="放大：${esc(FIGS[i].cap)}"><img loading="lazy" src="${esc(FIGS[i].file)}" alt="${esc(FIGS[i].cap)}"></button><figcaption>${capHTML(FIGS[i])}</figcaption></figure>`;
   const inl=new Map(),rest={};
   FIGS.forEach((f,i)=>{
     const blk=document.querySelector(`.blk[data-mk="${f.blk}"]`);if(!blk)return;
@@ -319,7 +320,7 @@ function renderGal(){
     blk.append(g);
   });
 }
-function lbShow(i){lbI=(i+FIGS.length)%FIGS.length;$('#lbImg').src=FIGS[lbI].file;$('#lbImg').alt=FIGS[lbI].cap;$('#lbCap').textContent=FIGS[lbI].cap;$('#lb').classList.add('show')}
+function lbShow(i){lbI=(i+FIGS.length)%FIGS.length;$('#lbImg').src=FIGS[lbI].file;$('#lbImg').alt=FIGS[lbI].cap;$('#lbCap').innerHTML=capHTML(FIGS[lbI]);$('#lb').classList.add('show')}
 document.addEventListener('click',e=>{const b=e.target.closest('[data-fi]');if(b)lbShow(+b.dataset.fi)});
 $('#lbX').onclick=()=>$('#lb').classList.remove('show');$('#lbPrev').onclick=()=>lbShow(lbI-1);$('#lbNext').onclick=()=>lbShow(lbI+1);
 $('#lb').addEventListener('click',e=>{if(e.target.id==='lb')$('#lb').classList.remove('show')});
