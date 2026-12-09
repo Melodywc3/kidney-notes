@@ -193,3 +193,5 @@ mark.hl{color:inherit;padding:.05em 0;border-radius:2px;cursor:pointer;-webkit-b
 .gal.inl .gal-h{margin-bottom:calc(var(--u)*.5)}
 
 .lb p a{color:#9fd3d8}
+
+.credit{font-size:.8rem;color:var(--mute);margin:-.9rem 0 var(--u);letter-spacing:.02em}
