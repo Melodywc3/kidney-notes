@@ -7,7 +7,7 @@
 <meta name="claude:search" content="腎臟生理學互動講義，涵蓋尿液濃縮、逆流倍增、ADH、鉀鈣磷鎂、葡萄糖再吸收、酸鹼平衡與腎臟臨床。每段附示意圖與多種題型的檢核題（選擇、多選、是非、填空、計算、排序、配對、回想卡），可標記段落與題目並加註筆記。像一本可作答、可畫重點的電子讀書筆記。">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300..700&display=swap">
-<link rel="stylesheet" href="css/style.css?v=202612090249">
+<link rel="stylesheet" href="css/style.css?v=202612090907">
 </head>
 <body>
 
@@ -15,7 +15,8 @@
   <button class="tb" id="tocBtn" aria-label="收合或展開目錄" aria-controls="toc" aria-expanded="true"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M2 4h14M2 9h14M2 14h14" stroke="currentColor" stroke-width="1.8"/></svg>目錄</button>
   <h1>腎臟生理互動講義</h1><span class="sub">B12 生理 vol.15・林水龍老師 Kidney 第 2–4 堂</span>
   <span class="sp"></span>
-  <span class="stat">作答 <b id="stA">0</b>/<b id="stN">0</b>・答對 <b id="stC">0</b></span>
+  <span class="stat"><span class="pbar" aria-hidden="true"><i id="stBar"></i></span>作答 <b id="stA">0</b>/<b id="stN">0</b>・答對 <b id="stC">0</b></span>
+  <span class="rdbar" id="rdBar" aria-hidden="true"></span>
   <button class="tb" id="fsDn" aria-label="字體縮小">A−</button><button class="tb" id="fsUp" aria-label="字體放大">A＋</button>
   <button class="tb" id="onlyMk" aria-pressed="false">只看標記</button>
   <button class="tb" id="mkBtn">我的標記 <b id="mkN">0</b></button>
@@ -144,6 +145,7 @@
 <p>腎臟<dfn>沒有主動轉運水的機制</dfn>：回收 Na⁺ 造成滲透壓差，水經 aquaporin（穿細胞）或細胞間隙被動移動。各段回收水：PT 約 65%、Henle 環約 15%、集尿管由 ADH 決定（最多再約 16%）。</p>
 <p><dfn>清除率（clearance）</dfn>：每分鐘有多少毫升血漿裡的某物質被完全移到尿中。公式 C = U × V ÷ P（U 尿中濃度、V 尿量 mL/min、P 血漿濃度）。只過濾、不回收也不分泌的物質（inulin，一種植物多醣，檢查時由靜脈注射），清除率等於 GFR；有被分泌的物質（creatinine，肌肉代謝產生的廢物，有少量分泌）清除率高於 GFR；有被回收的物質（葡萄糖）清除率低於 GFR。</p>
 <p><dfn>為什麼這樣算</dfn>：U × V 是每分鐘從尿排出的量（mg/min）；P 是每 1 mL 血漿裡有多少 mg。排出量 ÷ P，就是「這些量原本分布在幾 mL 血漿裡」。例：inulin 血漿濃度 1 mg/mL，尿中 125 mg/mL，尿量 1 mL/min → C = 125 × 1 ÷ 1 = 125 mL/min。Inulin 只被過濾，排出量等於過濾量 GFR × P，代入公式 C = GFR × P ÷ P = GFR，所以 inulin 的清除率就是 GFR。</p>
+<p><dfn>腎血漿流量與過濾分率</dfn>：流進腎臟的是全血，但只有血漿能被過濾，血球不能。所以先把腎血流量（RBF）換成<dfn>腎血漿流量（renal plasma flow，RPF）</dfn>：RPF = RBF × (1 − Hct)，Hct 是血球容積比。<dfn>過濾分率（filtration fraction，FF）</dfn>是流過腎絲球的血漿中被濾出的比例：FF = GFR ÷ RPF。例：RBF 1250 mL/min、Hct 50% → RPF = 1250 × 0.5 = 625 mL/min；GFR 125 mL/min → FF = 125 ÷ 625 = 20%。正常約 20%，其餘 80% 的血漿從出球小動脈離開。Inulin 的清除率等於 GFR，不等於 RPF，因為流過腎臟的 inulin 只有被濾出的那 20% 進入尿中；要估計 RPF 要用 PAH（para-aminohippurate）這種幾乎完全被過濾加分泌、流過一次就被清光的物質。</p>
 <p><dfn>TF/P</dfn> 是腎小管液濃度 ÷ 血漿濃度。</p>
 <p>看幾種物質沿腎小管的變化，可以比較過濾、再吸收、分泌三者的組合。<dfn>Inulin</dfn> 只被過濾，不回收也不分泌，所以沿腎小管總量不變；但水一路被回收，它的濃度就一路上升。管內濃度是血漿的幾倍，就表示水被收走了多少，例如 TF/P = 3 代表已回收 2/3 的水：inulin 的量沒變，水只剩原本的 1/3，同樣的量溶在 1/3 的水裡，濃度就變成 3 倍。<dfn>Creatinine</dfn> 除了過濾，近曲小管還分泌一些，所以用它算出的清除率比真正的 GFR 稍高。<dfn>葡萄糖</dfn>在近曲小管前段就被 SGLT 全部收回。<dfn>尿素</dfn>在近曲小管被部分回收，在 Henle 環又有尿素從組織液進來，到集尿管再被回收，這個往返叫尿素循環（第二章）。<dfn>Na⁺</dfn> 只回收、不分泌，所以一路減少。</p>
 <div class="scroll"><table class="stack"><thead><tr><th>物質</th><th>沿腎小管</th><th>原因</th></tr></thead><tbody>
@@ -221,6 +223,7 @@
 <p class="clin"><b>臨床：</b>尿素來自蛋白質。蛋白質攝取太少 → 尿素不足 → 內髓質不夠濃 → 尿濃縮能力下降，例如夜尿增加。</p>
 <p><dfn>為什麼尿素會留在內髓質</dfn>：集尿管把約 80% 的尿素送回組織液，Henle 細段只把約 50% 的尿素從組織液收進管內，回收比分泌多，所以尿素累積在內髓質。尿素使組織液變濃後，下降支的水被吸出更多，管內 NaCl 濃度提高，到了細段上升支，NaCl 更容易順濃度差被動流出。</p>
 <p><dfn>各區濃度</dfn>：髓質中濃度變化最大的是尿素，在內髓質集尿管受 vasopressin 作用後升到約 600–700 mmol/L。Na⁺ 與 Cl⁻ 在外髓質（粗上升支所在）因 NKCC2 而急劇上升，到內髓質就變化不大（集尿管只有 ENaC 稍微回收）。</p>
+<p><dfn>尿素怎麼通過細胞膜</dfn>：尿素靠尿素通道（UT-A1、UT-A3）順濃度差移動，是<dfn>被動的促進擴散</dfn>，不是消耗 ATP 的主動運輸。ADH 增加這些通道，所以 ADH 高時髓質集尿管回收較多尿素，尿中排出的尿素減少。肝臟把氨做成尿素或 glutamine，兩者都由腎臟處理；代謝性酸中毒時腎臟分解 glutamine 增加，以製造 NH₄⁺ 與 HCO₃⁻（第九章）。</p>
 </div>
 <div class="quiz" data-sec="s2"></div>
 </section>
@@ -278,6 +281,7 @@
 <div class="scroll"><table><thead><tr><th>增加 ADH</th><th>減少 ADH</th></tr></thead><tbody>
 <tr><td><b>血漿滲透壓↑（最重要）</b></td><td>血漿滲透壓↓</td></tr><tr><td>體液不足、低血壓</td><td>體液過多</td></tr><tr><td>噁心、疼痛、情緒、驚嚇；久站</td><td><b>酒精</b></td></tr><tr><td>carbamazepine、clofibrate、SSRI</td><td></td></tr></tbody></table></div></div>
 <p>影響 ADH 的其他因素補充：<dfn>久站</dfn>時血液積在下半身，身體偵測到上半身血量不足而增加 ADH；<dfn>酒精</dfn>抑制 ADH，而且酒本身與它的代謝產物都含水，所以尿多；許多抗憂鬱藥增加神經傳遞，使下視丘控制水分的神經核被過度活化。clofibrate 是降血脂藥，carbamazepine 是抗癲癇藥，SSRI 是抗憂鬱藥，三者都可能使 ADH 異常增加（詳見藥理學）。ADH 不明原因地過高，會使水被過度保留、血鈉下降。</p>
+<p><dfn>ADH 與口渴的門檻不同</dfn>：ADH 由下視丘製造、從<dfn>腦下垂體後葉</dfn>釋放。血漿滲透壓約超過 280 mOsm/kg 時 ADH 就開始增加；口渴的門檻較高，約 295 mOsm/kg。所以輕微缺水時先由 ADH 讓腎臟留水，缺得更多才會口渴。腎臟能調整的尿滲透壓範圍約 50（沒有 ADH）到 1200 mOsm/kg（ADH 最強）。例子：限水 4 小時，血漿滲透壓上升 → ADH 增加 → 尿滲透壓上升，兩者都增加；短時間喝 2 L 水，血漿滲透壓下降 → ADH 減少 → 尿變稀，兩者都下降。血壓或血量明顯下降時，ADH 也會大量分泌。</p>
 </div>
 <div class="blk mk" data-mk="s3-c" data-title="SIADH 與尿崩症">
 <h3>3. SIADH vs 尿崩症 ★★</h3>
@@ -375,6 +379,7 @@
 <p><dfn>讓 K⁺ 移入細胞、降低血鉀的因素</dfn>：insulin；交感神經或藥物活化 β₂ 腎上腺素受體。<dfn>酸中毒</dfn>則相反，細胞內 K⁺ 移到血中，造成高血鉀。</p>
 <p><dfn>腎臟哪裡分泌、哪裡回收</dfn>：分泌在晚期遠曲小管與皮質集尿管的主細胞（這兩段也有 ENaC 回收 Na⁺）。回收在近曲小管（最多）、粗上升支（NKCC2）、髓質集尿管的間細胞。細胞外液 K⁺ 偏高時，主細胞的分泌增加最明顯。</p>
 <p><dfn>間細胞的兩種作用</dfn>：管腔側的 H⁺/K⁺-ATPase 在血液偏酸時把 H⁺ 送到管腔排酸，同時把 K⁺ 收回細胞，所以酸中毒會加重高血鉀。突然吃進大量 K⁺ 時，間細胞的 BK 通道（大電導鉀通道）被啟動，把 K⁺ 分泌出去。</p>
+<p><dfn>腎上腺功能不足（Addison 病）</dfn>：腎上腺皮質被破壞，aldosterone 與 cortisol 都不足。沒有 aldosterone，集尿管回收 Na⁺ 與排 K⁺、排 H⁺ 都減少 → <dfn>低血鈉、高血鉀</dfn>、體液不足，可伴隨代謝性酸中毒。例如 Na⁺ 120、K⁺ 6.7 mEq/L 的組合就要想到它。相反地，原發性高醛固酮症是高血壓加低血鉀；低血鉀還會抑制胰臟 β 細胞分泌 insulin（β 細胞釋放 insulin 需要 K⁺ 相關的去極化），所以這些病人常有葡萄糖耐受不良。</p>
 </div>
 <div class="blk mk" data-mk="s5-b" data-title="aldosterone paradox 與鈉攝取">
 <h3>2. 為什麼有人 aldosterone 很高卻不低血鉀？ ★★</h3>
@@ -695,6 +700,7 @@
 <tr><td>RAAS</td><td>腎灌流下降、交感刺激</td><td>Ang II 收縮出球小動脈、增加 PT 回收 Na⁺；aldosterone 增加集尿管回收 Na⁺</td></tr>
 <tr><td>利尿鈉胜肽（natriuretic peptide）</td><td>ANP 主要來自心房，BNP 主要來自心室；心房或心室被撐大（舒張末期體積增加）時釋放</td><td>擴張入球小動脈、增加 GFR，抑制集尿管 Na⁺ 回收，抑制 renin 與 aldosterone → 排鈉、排水</td></tr>
 </tbody></table></div>
+<p><dfn>失血時 ANP 下降</dfn>：ANP 在心房被撐開時才釋放。失血使回心血量減少，心房被撐開的程度變小，ANP 分泌減少，不會增加；這和心衰竭時心房被撐大、ANP 上升正好相反。</p>
 <p><dfn>Neprilysin</dfn>（中性胜肽酶）負責分解利尿鈉胜肽。Neprilysin 抑制劑 sacubitril（與 ARB valsartan 合用）讓利尿鈉胜肽作用延長，用於心衰竭治療。但心衰竭病人血中的利尿鈉胜肽本來就很高，老師提到臨床上抑制它分解的額外效果並不大。</p>
 <p class="note"><b>課堂 Zuvio 的判斷：</b>交感神經增強會收縮入球與出球兩條小動脈，腎血流與 GFR 下降，不會只收縮出球小動脈而提高 GFR；交感神經刺激 renin 分泌、提高周邊阻力。這題的參考答案認為左心衰竭時血液回堵到左心房，由左心房釋放 ANP，所以「左心室舒張末期體積增加促進左心室釋放利尿鈉胜肽」判為錯誤。</p>
 </div>
@@ -871,9 +877,9 @@
 </aside>
 
 <div class="lb" id="lb" role="dialog" aria-label="放大檢視"><img id="lbImg" alt=""><p id="lbCap"></p><div class="ctl"><button id="lbPrev">← 上一張</button><button id="lbX">關閉</button><button id="lbNext">下一張 →</button></div></div>
-<script src="data/questions.js?v=202612090249"></script>
-<script src="data/figures.js?v=202612090249"></script>
-<script src="js/app.js?v=202612090249"></script>
-<script src="js/sim.js?v=202612090249"></script>
+<script src="data/questions.js?v=202612090907"></script>
+<script src="data/figures.js?v=202612090907"></script>
+<script src="js/app.js?v=202612090907"></script>
+<script src="js/sim.js?v=202612090907"></script>
 </body>
 </html>

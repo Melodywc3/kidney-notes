@@ -58,7 +58,7 @@ function renderQuiz(){
   let n=0;
   $$('.quiz').forEach(box=>{
     const qs=Q.filter(q=>q.sec===box.dataset.sec);if(!qs.length)return;
-    box.innerHTML='<div class="qz-h">檢核站</div>'+qs.map(q=>qHTML(q,++n)).join('');
+    box.innerHTML='<div class="qz-h">檢核站<span class="qp"><span class="pbar" aria-hidden="true"><i></i></span><span class="qpt"></span></span></div>'+qs.map(q=>qHTML(q,++n)).join('');
     qs.forEach(q=>{
       const el=box.querySelector(`[data-qid="${q.id}"]`);el._seq=[];
       el.addEventListener('click',e=>{
@@ -75,7 +75,11 @@ function renderQuiz(){
   });
 }
 function renderQuizOne(){renderQuiz()}
-function stats(){const ids=Q.filter(q=>q.type!=='flash').map(q=>q.id);const a=ids.filter(i=>ST[i]);$('#stN').textContent=ids.length;$('#stA').textContent=a.length;$('#stC').textContent=a.filter(i=>ST[i].ok).length}
+function stats(){const ids=Q.filter(q=>q.type!=='flash').map(q=>q.id);const a=ids.filter(i=>ST[i]);$('#stN').textContent=ids.length;$('#stA').textContent=a.length;$('#stC').textContent=a.filter(i=>ST[i].ok).length;$('#stBar').style.width=(ids.length?a.length/ids.length*100:0)+'%';
+  $$('.quiz').forEach(box=>{const qs=Q.filter(q=>q.sec===box.dataset.sec);const qp=$('.qp',box);if(!qp)return;const d=qs.filter(q=>ST[q.id]).length,c=qs.filter(q=>ST[q.id]&&ST[q.id].ok).length;$('i',qp).style.width=(qs.length?d/qs.length*100:0)+'%';$('.qpt',qp).textContent=`已作答 ${d}/${qs.length}・答對 ${c}`});
+  $$('#toc a[data-s]').forEach(a=>{const qs=Q.filter(q=>q.sec===a.dataset.s);if(!qs.length)return;const d=qs.filter(q=>ST[q.id]).length;$('.c',a).textContent=`${d}/${qs.length} 題`;a.classList.toggle('done',d===qs.length)})}
+function rdProg(){const h=document.documentElement,m=h.scrollHeight-h.clientHeight;$('#rdBar').style.width=(m>0?h.scrollTop/m*100:0)+'%'}
+addEventListener('scroll',rdProg,{passive:true});addEventListener('resize',rdProg);
 
 /* ---------- 目錄 ---------- */
 function toc(){
@@ -177,5 +181,5 @@ document.addEventListener('keydown',e=>{if(!$('#lb').classList.contains('show'))
 
 /* 窄螢幕表格：每格標上欄名 */
 $$('table.stack').forEach(t=>{const h=$$('thead th',t).map(x=>x.textContent);$$('tbody tr',t).forEach(r=>[...r.children].forEach((c,i)=>{if(h[i])c.dataset.l=h[i]}))});
-renderGal();renderQuiz();toc();applyMarks();stats();
+renderGal();renderQuiz();toc();applyMarks();stats();rdProg();
 }
