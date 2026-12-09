@@ -168,3 +168,16 @@ select.in{width:auto;max-width:100%}
 @media(max-width:1000px){.fig.side{grid-template-columns:1fr}}
 .sumh{font-size:.875rem;font-weight:600;color:var(--mute);margin:calc(var(--u)*1.2) 0 0;letter-spacing:.08em}
 dfn{font-style:normal;font-weight:600;color:var(--pri)}
+
+/* 螢光筆、閱讀位置 */
+mark.hl{color:inherit;padding:.05em 0;border-radius:2px;cursor:pointer;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.hl-y{background:var(--m1)}.hl-b{background:var(--m3)}.hl-p{background:var(--m2)}
+.hlbar{position:fixed;z-index:55;display:none;gap:6px;padding:6px;background:var(--paper);border:1px solid var(--ink);border-radius:4px}
+.hlbar.show{display:flex}
+.hlbar button{min-width:44px;min-height:44px;border:2px solid transparent;border-radius:3px;font-size:.875rem;font-weight:600;color:var(--ink)}
+.hlbar button[aria-pressed=true]{border-color:var(--ink)}
+.hlbar .del{display:none;background:transparent;border:1px solid var(--line)}.hlbar.edit .del{display:block}
+.mi .d.hl-y,.mi .d.hl-b,.mi .d.hl-p{border:1px solid var(--line)}
+.toast{position:fixed;z-index:45;left:50%;bottom:20px;transform:translate(-50%,140%);display:flex;align-items:center;gap:10px;max-width:min(640px,94vw);padding:10px 12px 10px 16px;background:var(--paper);border:1px solid var(--ink);font-size:.875rem;transition:transform .25s}
+.toast.show{transform:translate(-50%,0)}.toast .m{flex:1}
+@media print{mark.hl{background:none;text-decoration:underline}.hlbar,.toast{display:none!important}}

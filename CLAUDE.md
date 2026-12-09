@@ -8,7 +8,7 @@
 | --- | --- |
 | `index.html` | 頁首、目錄容器、17 個章節的內容與自繪 SVG。DOM 順序是 s0、s13–s16、s1–s12（s13–s16 是後加的 vol.14 章節，id 不改，只改位置）；目錄編號與 `h2` 的中文數字依 DOM 順序，內文交叉引用寫「第N章第 M 節」，調整章節順序時要一併改 |
 | `css/style.css` | 全部樣式。顏色用 `:root` 的變數（`--pri` 深青、`--acc` 磚紅、`--m1/2/3` 標記色），亮暗主題用 `light-dark()` |
-| `js/app.js` | 題目渲染與批改、標記、目錄、字體、共筆圖庫與放大檢視 |
+| `js/app.js` | 題目渲染與批改、標記、螢光筆、閱讀位置、目錄、字體、共筆圖庫與放大檢視 |
 | `data/questions.js` | 題庫 `window.QUESTIONS` |
 | `data/figures.js` | 共筆圖清單 `window.FIGURES` |
 | `assets/img/` | 圖（jpg）。共筆圖檔名 `<區塊 id>-<序號>.jpg`；網路文獻圖 `<區塊 id>-w<序號>.jpg`，`src` 寫 `Wikimedia Commons: 原檔名`，`cap` 末尾註明出處與授權 |
@@ -48,6 +48,7 @@
 ## 不可破壞的規則
 
 - **不要改已存在的 `data-mk` 與題目 `id`**：localStorage 的標記（`kmarks`）與作答紀錄（`kq`）用它們當 key，改了舊資料會對不上。要改名就同時寫遷移程式。
+- 螢光筆（`khl`）存「所在 `.blk` 的 `data-mk` ＋ 原文與前後 30 字」，改字後會用原文重新定位；改到原文就找不到（抽屜會標示）。閱讀位置（`kpos`）存最上方可見的 `.blk` 與其中的比例。兩者也經 `claude.use('db')` 同步（文件 id：`h-…`、`pos`）。
 - localStorage 存取一律包 try/catch（`LS` 物件已處理）。
 - 動態插入的文字一律經過 `esc()` 或 `textContent`。
 - `js/app.js` 末尾的 `claude.use('db')` 區段只在 Claude artifact 環境生效（跨裝置同步標記），其他環境會自動略過，不要刪。
