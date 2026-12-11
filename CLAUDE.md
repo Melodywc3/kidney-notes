@@ -45,6 +45,10 @@
 
 `{"blk": "s5-a", "file": "assets/img/s5-a-1.jpg", "cap": "說明", "src": "原 docx 檔名", "at": "段落開頭文字"}`。`blk` 對應 `.blk` 的 `data-mk`；`at` 是該區塊內某個段落（`p`、`.f`、表格、清單或 `figure.fig`）去掉空白後的開頭文字（在區塊內唯一），圖會放在那段文字正下方。圖說引用期刊文獻時加 `"cite": "圖說中的引用文字", "doi": "10.xxxx/..."`，畫面會把那段文字變成 DOI 連結。沒有 `at` 或找不到該段時，圖退回區塊底部的「本節其他共筆圖」。改段落開頭文字時要一併更新 `at`。新增圖：放進 `assets/img/`（寬度 ≤ 1400px，jpg），再加一筆。
 
+## 本機課本圖（local/，不上傳）
+
+`local/` 已列入 `.gitignore`，放有版權的課本圖（`local/guyton/*.jpg`，由 Guyton PDF 裁切）與清單 `local/figures.js`（`window.LOCAL_FIGS`，欄位同共筆圖，另有 `hide`）。只有用 `file://` 開啟時 `app.js` 才會載入它：圖放在 `at` 指到的段落下方；`hide: true` 時 `at` 指到的自繪 `figure.fig` 會隱藏，改顯示課本圖。公開網站（GitHub Pages）沒有這個資料夾，照常顯示自繪圖。網站即使 repo 設為私人仍是公開的，所以課本圖不可提交進 git。
+
 ## 不可破壞的規則
 
 - **不要改已存在的 `data-mk` 與題目 `id`**：localStorage 的標記（`kmarks`）與作答紀錄（`kq`）用它們當 key，改了舊資料會對不上。要改名就同時寫遷移程式。

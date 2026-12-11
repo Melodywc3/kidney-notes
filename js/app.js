@@ -306,11 +306,11 @@ function renderGal(){
     const blk=document.querySelector(`.blk[data-mk="${f.blk}"]`);if(!blk)return;
     let el=null;
     if(f.at)el=[...blk.querySelectorAll('p,.f,table,dl,ul,ol,figure.fig')].find(x=>!x.parentElement.closest('figure.fig,table,dl,ul,ol,.gal,.quiz')&&nz(x.textContent).startsWith(f.at));
-    if(el){if(!inl.has(el))inl.set(el,[]);inl.get(el).push(i)}else(rest[f.blk]=rest[f.blk]||[]).push(i);
+    if(el){if(f.hide&&el.matches('figure.fig'))el.hidden=true;if(!inl.has(el))inl.set(el,[]);inl.get(el).push(i)}else(rest[f.blk]=rest[f.blk]||[]).push(i);
   });
   inl.forEach((ids,el)=>{
     const g=document.createElement('div');g.className='gal inl';
-    g.innerHTML=`<div class="gal-h">共筆圖・點圖放大</div><div class="gal-g">`+ids.map(fig).join('')+'</div>';
+    g.innerHTML=`<div class="gal-h">${ids.every(i=>FIGS[i].local)?'課本圖':'共筆圖'}・點圖放大</div><div class="gal-g">`+ids.map(fig).join('')+'</div>';
     const t=el.parentElement.classList.contains('scroll')?el.parentElement:el;t.after(g);
   });
   Object.keys(rest).forEach(k=>{
@@ -328,5 +328,7 @@ document.addEventListener('keydown',e=>{if(!$('#lb').classList.contains('show'))
 
 /* 窄螢幕表格：每格標上欄名 */
 $$('table.stack').forEach(t=>{const h=$$('thead th',t).map(x=>x.textContent);$$('tbody tr',t).forEach(r=>[...r.children].forEach((c,i)=>{if(h[i])c.dataset.l=h[i]}))});
-renderGal();renderQuiz();toc();applyMarks();hlApplyAll();drawList();stats();rdProg();setTimeout(()=>posOffer(POS0),500);
+const boot=()=>{renderGal();renderQuiz();toc();applyMarks();hlApplyAll();drawList();stats();rdProg();setTimeout(()=>posOffer(POS0),500)};
+/* 本機版：有 local/figures.js（不上傳）時加入課本圖，hide 的自繪圖改顯示課本圖 */
+if(location.protocol==='file:'){const s=document.createElement('script');s.src='local/figures.js';s.onload=()=>{(window.LOCAL_FIGS||[]).forEach(f=>FIGS.push(Object.assign({},f,{local:1})));boot()};s.onerror=boot;document.head.append(s)}else boot();
 }
